@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spielplan-Generator – Handballturnier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="app-header no-print">
+  <div>
+    <h1>Spielplan-Generator</h1>
+    <p class="subtitle">Kinder-Handballturnier · Eingaben wie in der Konfigurationsdatei (YAML) · Ausgabe zum Drucken</p>
+  </div>
+  <div class="header-actions">
+    <button type="button" id="btn-generate" class="primary">Spielplan erzeugen</button>
+    <button type="button" id="btn-print">Drucken / PDF</button>
+    <button type="button" id="btn-reset" class="ghost">Zurücksetzen</button>
+  </div>
+  <details class="print-hint no-print">
+    <summary>Die Zeilen „Datum · URL · Seitenzahl“ im Ausdruck loswerden</summary>
+    <p>
+      Diese Angaben setzt der Browser beim Drucken selbst hinzu (Kopf- und Fußzeile) – eine
+      Webseite kann sie aus Sicherheitsgründen nicht abschalten. Im Druckdialog einmal abwählen,
+      der Browser merkt sich das:
+    </p>
+    <ul>
+      <li><strong>Chrome / Edge:</strong> „Weitere Einstellungen“ → <em>Kopf- und Fußzeilen</em> abwählen</li>
+      <li><strong>Safari:</strong> „Details einblenden“ → <em>Kopf- und Fußzeilen drucken</em> abwählen
+        (oder Ränder auf „Keine“ stellen)</li>
+      <li><strong>Firefox:</strong> Ränder auf „Keine“ stellen</li>
+    </ul>
+    <p>
+      Garantiert ohne diese Zeilen und ohne Klicks: <code>uv run python tools/web_to_pdf.py</code>
+      erzeugt <code>output/spielplan-web.pdf</code> direkt aus dieser Seite.
+    </p>
+  </details>
+</header>
+
+<p id="message" class="message no-print" hidden></p>
+
+<form id="form" class="no-print" autocomplete="off">
+  <fieldset>
+    <legend>Turnier</legend>
+    <label>Titel <span class="path">turnier.titel</span>
+      <input type="text" id="f-titel" value="Mini-Handballturnier">
+    </label>
+    <label>Datum <span class="path">turnier.datum</span>
+      <input type="text" id="f-datum" value="2027-06-12" placeholder="JJJJ-MM-TT oder TT.MM.JJJJ">
+    </label>
+    <label>Beginn <span class="path">turnier.startzeit</span>
+      <input type="time" id="f-startzeit" value="10:00">
+    </label>
+    <label>Ort <span class="path">turnier.ort</span>
+      <input type="text" id="f-ort" value="Sporthalle am Park, Musterstadt">
+    </label>
+  </fieldset>
+
+  <fieldset class="wide">
+    <legend>Mannschaften <span class="path">teams</span></legend>
+    <label class="full">Eine Mannschaft pro Zeile; für die Vereinsregel wird „Verein I/II“ automatisch erkannt,
+      explizit geht auch <code>Verein: Mannschaft</code>.
+      <textarea id="f-teams" rows="8">TV Musterstadt I
+TV Musterstadt II
+SV Beispielheim I
+SV Beispielheim II
+HSG Nordwind
+TuS Sonnenau
+SG Lindental</textarea>
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Zeit &amp; Felder</legend>
+    <label>Spielfelder <span class="path">felder</span>
+      <input type="number" id="f-felder" value="2" min="1" max="6" step="1">
+    </label>
+    <label>Spieldauer (Min.) <span class="path">zeit.spieldauer_minuten</span>
+      <input type="number" id="f-spieldauer" value="10" min="1" step="1">
+    </label>
+    <label>Pause zwischen Spielen (Min.) <span class="path">zeit.pause_minuten</span>
+      <input type="number" id="f-pause" value="4" min="0" step="1">
+    </label>
+    <label>Turnierdauer (Min.) <span class="path">zeit.turnierdauer_minuten</span>
+      <input type="number" id="f-turnierdauer" value="140" min="1" step="1">
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Regeln</legend>
+    <label class="check">
+      <input type="checkbox" id="f-verein">
+      Vereinsduelle erlaubt <span class="path">regeln.gleicher_verein_erlaubt</span>
+    </label>
+    <label>Mindestpausen pro Mannschaft <span class="path">regeln.min_pausen_pro_team</span>
+      <input type="number" id="f-minpausen" value="1" min="0" step="1">
+    </label>
+    <label>Höchstens Pausen in Folge <span class="path">regeln.max_pausen_in_folge</span>
+      <input type="number" id="f-maxfolge" value="2" min="0" step="1">
+    </label>
+    <label>Variante (seed, optional) <span class="path">regeln.seed</span>
+      <input type="number" id="f-seed" placeholder="leer = Standard" step="1">
+    </label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Ausgabe</legend>
+    <label class="check">
+      <input type="checkbox" id="f-ergebnisse">
+      Ergebnisspalten anzeigen <span class="path">ergebnisse</span>
+    </label>
+    <label class="full">Hinweise für den Plan <span class="path">hinweise</span>
+      <textarea id="f-hinweise" rows="2" placeholder="eine Zeile pro Hinweis"></textarea>
+    </label>
+  </fieldset>
+
+  <fieldset class="wide">
+    <legend>Konfigurationsdatei (YAML)</legend>
+    <p class="hint">
+      Text einfügen und „Übernehmen“: entweder eine komplette Turnierkonfiguration
+      (<code>config.yaml</code>) oder nur eine Mannschaftsliste (eine Mannschaft pro Zeile).
+    </p>
+    <textarea id="f-yaml" rows="6" placeholder="turnier:&#10;  titel: ..."></textarea>
+    <div class="row-actions">
+      <button type="button" id="btn-yaml-apply">Übernehmen</button>
+      <button type="button" id="btn-yaml-export">Aktuelle Einstellungen als YAML anzeigen</button>
+    </div>
+  </fieldset>
+</form>
+
+<main id="plan" class="plan" aria-live="polite"></main>
+
+<script src="planer.js"></script>
+<script src="config-io.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+# Beispielkonfiguration für den Spielplan-Generator (Beispieldaten, fiktive Vereine)
+# Alle Optionen mit Erklärung. Eigene Turniere am besten als eigene Datei anlegen,
+# z. B. "mein-turnier.yaml" (config.yaml und config.local.yaml sind von git ausgenommen).
+#
+# Aufruf:  uv run turnierplaner --config config.example.yaml
+
+turnier:
+  titel: "Mini-Handballturnier"
+  datum: "2027-06-12"            # JJJJ-MM-TT oder TT.MM.JJJJ
+  startzeit: "10:00"             # Beginn des ersten Spiels (HH:MM)
+  ort: "Sporthalle am Park, Musterstadt"   # darf leer bleiben
+
+# Mannschaften als Liste. "Verein I/II" wird für die Vereinsregel automatisch als
+# Verein erkannt; explizit geht auch "Verein: Mannschaft". Über "vereine" lässt sich
+# die Zuordnung erzwingen.
+teams:
+  liste:
+    - "TV Musterstadt I"
+    - "TV Musterstadt II"
+    - "SV Beispielheim I"
+    - "SV Beispielheim II"
+    - "HSG Nordwind"
+    - "TuS Sonnenau"
+    - "SG Lindental"
+  # vereine:
+  #   "TV Musterstadt I": "TV Musterstadt"
+
+felder: 2                        # 1 bis N Spielfelder
+
+zeit:
+  spieldauer_minuten: 10         # Dauer eines Spiels
+  pause_minuten: 4               # Pause zwischen zwei Spielen
+  turnierdauer_minuten: 140      # gesamte Turnierdauer (Spiele werden eingepasst)
+
+regeln:
+  gleicher_verein_erlaubt: false # dürfen "TV Musterstadt I" und II gegeneinander spielen?
+  min_pausen_pro_team: 1         # Mindestzahl Zeitfenster ohne eigenes Spiel pro Mannschaft
+  max_pausen_in_folge: 2         # möglichst kurze Pausenserien (0 = ohne Vorgabe)
+  seed: null                     # Zahl setzen für reproduzierbare Varianten
+
+hinweise:                        # zusätzliche Hinweise für den Plan
+  - "Halle ab 9:30 Uhr geöffnet"
+
+ergebnisse: false              # false = keine Ergebnisspalten (z. B. bei Kindern)
+
+ausgabe:
+  excel: "output/spielplan.xlsx"
+  pdf: "output/spielplan.pdf"
+  pdf_erzeugen: true             # false = nur Excel

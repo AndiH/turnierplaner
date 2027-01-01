@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Erzeugte Pläne
+output/
+
+# Website-Build für GitHub Pages
+_site/
+
+# Lokale Turnierdaten – bleiben auf dem eigenen Rechner
+config.local.yaml
+*.local.yaml
+turniere/
+teams.txt
+
+# LaTeX-Hilfsdateien
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz

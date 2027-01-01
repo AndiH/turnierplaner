@@ -1,0 +1,4790 @@
+[
+ {
+  "name": "standard_140min",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II",
+    "HSG Nordwind",
+    "TuS Sonnenau",
+    "SG Lindental"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 140,
+    "fields": 2,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 10,
+  "windowSlots": 10,
+  "capacity": 20,
+  "gameCount": 19,
+  "usedSlots": 10,
+  "pairingsTotal": 19,
+  "maxBreakStreak": 2,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "SG Lindental",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "TuS Sonnenau",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "HSG Nordwind",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 5,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SG Lindental",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 6,
+    "slot": 3,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "TuS Sonnenau",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 7,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "HSG Nordwind",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 8,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SG Lindental",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 9,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim I",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 10,
+    "slot": 5,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim II",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 11,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "TuS Sonnenau",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 12,
+    "slot": 6,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "SG Lindental",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 13,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim I",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 14,
+    "slot": 7,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "TuS Sonnenau",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 15,
+    "slot": 8,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim II",
+    "teamB": "HSG Nordwind",
+    "label": "11:38–11:48"
+   },
+   {
+    "number": 16,
+    "slot": 8,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SG Lindental",
+    "label": "11:38–11:48"
+   },
+   {
+    "number": 17,
+    "slot": 9,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "TuS Sonnenau",
+    "label": "11:52–12:02"
+   },
+   {
+    "number": 18,
+    "slot": 9,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "HSG Nordwind",
+    "label": "11:52–12:02"
+   },
+   {
+    "number": 19,
+    "slot": 10,
+    "fieldNo": 1,
+    "teamA": "TuS Sonnenau",
+    "teamB": "SG Lindental",
+    "label": "12:06–12:16"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:14–10:24",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:28–10:38",
+    "games": [
+     5,
+     6
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:42–10:52",
+    "games": [
+     7,
+     8
+    ]
+   },
+   {
+    "number": 5,
+    "label": "10:56–11:06",
+    "games": [
+     9,
+     10
+    ]
+   },
+   {
+    "number": 6,
+    "label": "11:10–11:20",
+    "games": [
+     11,
+     12
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:24–11:34",
+    "games": [
+     13,
+     14
+    ]
+   },
+   {
+    "number": 8,
+    "label": "11:38–11:48",
+    "games": [
+     15,
+     16
+    ]
+   },
+   {
+    "number": 9,
+    "label": "11:52–12:02",
+    "games": [
+     17,
+     18
+    ]
+   },
+   {
+    "number": 10,
+    "label": "12:06–12:16",
+    "games": [
+     19
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     1,
+     3,
+     6,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3,
+     6,
+     8,
+     10
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     1,
+     4,
+     7,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "HSG Nordwind",
+    "club": "HSG Nordwind",
+    "played": 6,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3,
+     5,
+     7,
+     10
+    ]
+   },
+   {
+    "name": "TuS Sonnenau",
+    "club": "TuS Sonnenau",
+    "played": 6,
+    "breaks": 4,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     2,
+     4,
+     5,
+     8
+    ]
+   },
+   {
+    "name": "SG Lindental",
+    "club": "SG Lindental",
+    "played": 6,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     5,
+     7,
+     9
+    ]
+   }
+  ],
+  "unscheduledPairs": [],
+  "notes": [
+   "Zu wenige Teams für die Turnierdauer: 19 mögliche Paarungen, 20 Plätze. Das Turnier endet entsprechend früher.",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
+   "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
+  ],
+  "warnings": []
+ },
+ {
+  "name": "standard_120min",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II",
+    "HSG Nordwind",
+    "TuS Sonnenau",
+    "SG Lindental"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 120,
+    "fields": 2,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 8,
+  "windowSlots": 8,
+  "capacity": 16,
+  "gameCount": 16,
+  "usedSlots": 8,
+  "pairingsTotal": 19,
+  "maxBreakStreak": 2,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "SG Lindental",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "TuS Sonnenau",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "HSG Nordwind",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 5,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SG Lindental",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 6,
+    "slot": 3,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "TuS Sonnenau",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 7,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "HSG Nordwind",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 8,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SG Lindental",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 9,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim I",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 10,
+    "slot": 5,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim II",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 11,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "TuS Sonnenau",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 12,
+    "slot": 6,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "SG Lindental",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 13,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim I",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 14,
+    "slot": 7,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "TuS Sonnenau",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 15,
+    "slot": 8,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim II",
+    "teamB": "HSG Nordwind",
+    "label": "11:38–11:48"
+   },
+   {
+    "number": 16,
+    "slot": 8,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SG Lindental",
+    "label": "11:38–11:48"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:14–10:24",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:28–10:38",
+    "games": [
+     5,
+     6
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:42–10:52",
+    "games": [
+     7,
+     8
+    ]
+   },
+   {
+    "number": 5,
+    "label": "10:56–11:06",
+    "games": [
+     9,
+     10
+    ]
+   },
+   {
+    "number": 6,
+    "label": "11:10–11:20",
+    "games": [
+     11,
+     12
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:24–11:34",
+    "games": [
+     13,
+     14
+    ]
+   },
+   {
+    "number": 8,
+    "label": "11:38–11:48",
+    "games": [
+     15,
+     16
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3,
+     6
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 4,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 4,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     4,
+     7
+    ]
+   },
+   {
+    "name": "HSG Nordwind",
+    "club": "HSG Nordwind",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3,
+     5,
+     7
+    ]
+   },
+   {
+    "name": "TuS Sonnenau",
+    "club": "TuS Sonnenau",
+    "played": 4,
+    "breaks": 4,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     2,
+     4,
+     5,
+     8
+    ]
+   },
+   {
+    "name": "SG Lindental",
+    "club": "SG Lindental",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     5,
+     7
+    ]
+   }
+  ],
+  "unscheduledPairs": [
+   [
+    "SV Beispielheim I",
+    "HSG Nordwind"
+   ],
+   [
+    "TV Musterstadt II",
+    "TuS Sonnenau"
+   ],
+   [
+    "TuS Sonnenau",
+    "SG Lindental"
+   ]
+  ],
+  "notes": [
+   "3 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
+   "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
+  ],
+  "warnings": []
+ },
+ {
+  "name": "drei_felder",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II",
+    "HSG Nordwind",
+    "TuS Sonnenau",
+    "SG Lindental"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 120,
+    "fields": 3,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 8,
+  "windowSlots": 7,
+  "capacity": 24,
+  "gameCount": 19,
+  "usedSlots": 7,
+  "pairingsTotal": 19,
+  "maxBreakStreak": 1,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "SG Lindental",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "TuS Sonnenau",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 3,
+    "slot": 1,
+    "fieldNo": 3,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "HSG Nordwind",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 5,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SG Lindental",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 6,
+    "slot": 2,
+    "fieldNo": 3,
+    "teamA": "SV Beispielheim II",
+    "teamB": "TuS Sonnenau",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 7,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "HSG Nordwind",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 8,
+    "slot": 3,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SG Lindental",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 9,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim I",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 10,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim II",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 11,
+    "slot": 4,
+    "fieldNo": 3,
+    "teamA": "HSG Nordwind",
+    "teamB": "TuS Sonnenau",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 12,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim II",
+    "teamB": "SG Lindental",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 13,
+    "slot": 5,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "TuS Sonnenau",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 14,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "HSG Nordwind",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 15,
+    "slot": 6,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SG Lindental",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 16,
+    "slot": 6,
+    "fieldNo": 3,
+    "teamA": "TV Musterstadt II",
+    "teamB": "TuS Sonnenau",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 17,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim I",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 18,
+    "slot": 7,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "HSG Nordwind",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 19,
+    "slot": 7,
+    "fieldNo": 3,
+    "teamA": "TuS Sonnenau",
+    "teamB": "SG Lindental",
+    "label": "11:24–11:34"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:14–10:24",
+    "games": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:28–10:38",
+    "games": [
+     7,
+     8
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:42–10:52",
+    "games": [
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "number": 5,
+    "label": "10:56–11:06",
+    "games": [
+     12,
+     13
+    ]
+   },
+   {
+    "number": 6,
+    "label": "11:10–11:20",
+    "games": [
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:24–11:34",
+    "games": [
+     17,
+     18,
+     19
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 2,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     7
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 2,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     5
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 2,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3,
+     5
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 2,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3,
+     6
+    ]
+   },
+   {
+    "name": "HSG Nordwind",
+    "club": "HSG Nordwind",
+    "played": 6,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     5
+    ]
+   },
+   {
+    "name": "TuS Sonnenau",
+    "club": "TuS Sonnenau",
+    "played": 6,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "SG Lindental",
+    "club": "SG Lindental",
+    "played": 6,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     4
+    ]
+   }
+  ],
+  "unscheduledPairs": [],
+  "notes": [
+   "Zu wenige Teams für die Turnierdauer: 19 mögliche Paarungen, 24 Plätze. Das Turnier endet entsprechend früher.",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
+   "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
+  ],
+  "warnings": []
+ },
+ {
+  "name": "ein_feld",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II",
+    "HSG Nordwind",
+    "TuS Sonnenau",
+    "SG Lindental"
+   ],
+   "start": "2027-06-12T09:30",
+   "settings": {
+    "game_duration_minutes": 12,
+    "break_minutes": 3,
+    "total_duration_minutes": 150,
+    "fields": 1,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 10,
+  "windowSlots": 10,
+  "capacity": 10,
+  "gameCount": 10,
+  "usedSlots": 10,
+  "pairingsTotal": 19,
+  "maxBreakStreak": 4,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "SG Lindental",
+    "label": "09:30–09:42"
+   },
+   {
+    "number": 2,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "TuS Sonnenau",
+    "label": "09:45–09:57"
+   },
+   {
+    "number": 3,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:00–10:12"
+   },
+   {
+    "number": 4,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "HSG Nordwind",
+    "label": "10:15–10:27"
+   },
+   {
+    "number": 5,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SG Lindental",
+    "label": "10:30–10:42"
+   },
+   {
+    "number": 6,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim II",
+    "teamB": "TuS Sonnenau",
+    "label": "10:45–10:57"
+   },
+   {
+    "number": 7,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "HSG Nordwind",
+    "label": "11:00–11:12"
+   },
+   {
+    "number": 8,
+    "slot": 8,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SG Lindental",
+    "label": "11:15–11:27"
+   },
+   {
+    "number": 9,
+    "slot": 9,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim I",
+    "label": "11:30–11:42"
+   },
+   {
+    "number": 10,
+    "slot": 10,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim II",
+    "label": "11:45–11:57"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "09:30–09:42",
+    "games": [
+     1
+    ]
+   },
+   {
+    "number": 2,
+    "label": "09:45–09:57",
+    "games": [
+     2
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:00–10:12",
+    "games": [
+     3
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:15–10:27",
+    "games": [
+     4
+    ]
+   },
+   {
+    "number": 5,
+    "label": "10:30–10:42",
+    "games": [
+     5
+    ]
+   },
+   {
+    "number": 6,
+    "label": "10:45–10:57",
+    "games": [
+     6
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:00–11:12",
+    "games": [
+     7
+    ]
+   },
+   {
+    "number": 8,
+    "label": "11:15–11:27",
+    "games": [
+     8
+    ]
+   },
+   {
+    "number": 9,
+    "label": "11:30–11:42",
+    "games": [
+     9
+    ]
+   },
+   {
+    "number": 10,
+    "label": "11:45–11:57",
+    "games": [
+     10
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 3,
+    "breaks": 7,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8,
+     10
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 3,
+    "breaks": 7,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     9
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 3,
+    "breaks": 7,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     8,
+     10
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 3,
+    "breaks": 7,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "name": "HSG Nordwind",
+    "club": "HSG Nordwind",
+    "played": 3,
+    "breaks": 7,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     2,
+     3,
+     5,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "TuS Sonnenau",
+    "club": "TuS Sonnenau",
+    "played": 2,
+    "breaks": 8,
+    "longestBreakRun": 4,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "SG Lindental",
+    "club": "SG Lindental",
+    "played": 3,
+    "breaks": 7,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10
+    ]
+   }
+  ],
+  "unscheduledPairs": [
+   [
+    "HSG Nordwind",
+    "TuS Sonnenau"
+   ],
+   [
+    "SV Beispielheim I",
+    "HSG Nordwind"
+   ],
+   [
+    "SV Beispielheim II",
+    "HSG Nordwind"
+   ],
+   [
+    "SV Beispielheim II",
+    "SG Lindental"
+   ],
+   [
+    "TV Musterstadt I",
+    "SG Lindental"
+   ],
+   [
+    "TV Musterstadt I",
+    "TuS Sonnenau"
+   ],
+   [
+    "TV Musterstadt II",
+    "SV Beispielheim I"
+   ],
+   [
+    "TV Musterstadt II",
+    "TuS Sonnenau"
+   ],
+   [
+    "TuS Sonnenau",
+    "SG Lindental"
+   ]
+  ],
+  "notes": [
+   "9 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
+  ],
+  "warnings": [
+   "4 Pausen hintereinander bei TuS Sonnenau (Ziel: höchstens 2); mit dieser Mannschafts- und Feldzahl nicht besser darstellbar."
+  ]
+ },
+ {
+  "name": "zu_wenige_teams",
+  "input": {
+   "teams": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 120,
+    "fields": 2,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 8,
+  "windowSlots": 4,
+  "capacity": 16,
+  "gameCount": 6,
+  "usedSlots": 3,
+  "pairingsTotal": 6,
+  "maxBreakStreak": 1,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "A",
+    "teamB": "B",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "C",
+    "teamB": "D",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "A",
+    "teamB": "C",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "B",
+    "teamB": "D",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 5,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "A",
+    "teamB": "D",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 6,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "B",
+    "teamB": "C",
+    "label": "10:42–10:52"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:14–10:24",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:28–10:38",
+    "games": []
+   },
+   {
+    "number": 4,
+    "label": "10:42–10:52",
+    "games": [
+     5,
+     6
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "A",
+    "club": "A",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "B",
+    "club": "B",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "C",
+    "club": "C",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "D",
+    "club": "D",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   }
+  ],
+  "unscheduledPairs": [],
+  "notes": [
+   "Zu wenige Teams für die Turnierdauer: 6 mögliche Paarungen, 16 Plätze. Das Turnier endet entsprechend früher.",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
+   "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
+  ],
+  "warnings": []
+ },
+ {
+  "name": "zu_viele_teams",
+  "input": {
+   "teams": [
+    "Team 00",
+    "Team 01",
+    "Team 02",
+    "Team 03",
+    "Team 04",
+    "Team 05",
+    "Team 06",
+    "Team 07",
+    "Team 08",
+    "Team 09",
+    "Team 10",
+    "Team 11",
+    "Team 12",
+    "Team 13",
+    "Team 14",
+    "Team 15"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 120,
+    "fields": 2,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 8,
+  "windowSlots": 8,
+  "capacity": 16,
+  "gameCount": 16,
+  "usedSlots": 8,
+  "pairingsTotal": 120,
+  "maxBreakStreak": 3,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "Team 00",
+    "teamB": "Team 01",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "Team 02",
+    "teamB": "Team 03",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "Team 04",
+    "teamB": "Team 05",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "Team 06",
+    "teamB": "Team 07",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 5,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "Team 08",
+    "teamB": "Team 09",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 6,
+    "slot": 3,
+    "fieldNo": 2,
+    "teamA": "Team 10",
+    "teamB": "Team 11",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 7,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "Team 12",
+    "teamB": "Team 13",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 8,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "Team 14",
+    "teamB": "Team 15",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 9,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "Team 00",
+    "teamB": "Team 02",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 10,
+    "slot": 5,
+    "fieldNo": 2,
+    "teamA": "Team 01",
+    "teamB": "Team 03",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 11,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "Team 04",
+    "teamB": "Team 06",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 12,
+    "slot": 6,
+    "fieldNo": 2,
+    "teamA": "Team 05",
+    "teamB": "Team 07",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 13,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "Team 08",
+    "teamB": "Team 10",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 14,
+    "slot": 7,
+    "fieldNo": 2,
+    "teamA": "Team 09",
+    "teamB": "Team 11",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 15,
+    "slot": 8,
+    "fieldNo": 1,
+    "teamA": "Team 12",
+    "teamB": "Team 14",
+    "label": "11:38–11:48"
+   },
+   {
+    "number": 16,
+    "slot": 8,
+    "fieldNo": 2,
+    "teamA": "Team 13",
+    "teamB": "Team 15",
+    "label": "11:38–11:48"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:14–10:24",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:28–10:38",
+    "games": [
+     5,
+     6
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:42–10:52",
+    "games": [
+     7,
+     8
+    ]
+   },
+   {
+    "number": 5,
+    "label": "10:56–11:06",
+    "games": [
+     9,
+     10
+    ]
+   },
+   {
+    "number": 6,
+    "label": "11:10–11:20",
+    "games": [
+     11,
+     12
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:24–11:34",
+    "games": [
+     13,
+     14
+    ]
+   },
+   {
+    "number": 8,
+    "label": "11:38–11:48",
+    "games": [
+     15,
+     16
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "Team 00",
+    "club": "Team 00",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 01",
+    "club": "Team 01",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 02",
+    "club": "Team 02",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 03",
+    "club": "Team 03",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 04",
+    "club": "Team 04",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 05",
+    "club": "Team 05",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 06",
+    "club": "Team 06",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 07",
+    "club": "Team 07",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 08",
+    "club": "Team 08",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "Team 09",
+    "club": "Team 09",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "Team 10",
+    "club": "Team 10",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "Team 11",
+    "club": "Team 11",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "Team 12",
+    "club": "Team 12",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Team 13",
+    "club": "Team 13",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Team 14",
+    "club": "Team 14",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Team 15",
+    "club": "Team 15",
+    "played": 2,
+    "breaks": 6,
+    "longestBreakRun": 3,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "unscheduledPairs": [
+   [
+    "Team 00",
+    "Team 03"
+   ],
+   [
+    "Team 00",
+    "Team 04"
+   ],
+   [
+    "Team 00",
+    "Team 05"
+   ],
+   [
+    "Team 00",
+    "Team 06"
+   ],
+   [
+    "Team 00",
+    "Team 07"
+   ],
+   [
+    "Team 00",
+    "Team 08"
+   ],
+   [
+    "Team 00",
+    "Team 09"
+   ],
+   [
+    "Team 00",
+    "Team 10"
+   ],
+   [
+    "Team 00",
+    "Team 11"
+   ],
+   [
+    "Team 00",
+    "Team 12"
+   ],
+   [
+    "Team 00",
+    "Team 13"
+   ],
+   [
+    "Team 00",
+    "Team 14"
+   ],
+   [
+    "Team 00",
+    "Team 15"
+   ],
+   [
+    "Team 01",
+    "Team 02"
+   ],
+   [
+    "Team 01",
+    "Team 04"
+   ],
+   [
+    "Team 01",
+    "Team 05"
+   ],
+   [
+    "Team 01",
+    "Team 06"
+   ],
+   [
+    "Team 01",
+    "Team 07"
+   ],
+   [
+    "Team 01",
+    "Team 08"
+   ],
+   [
+    "Team 01",
+    "Team 09"
+   ],
+   [
+    "Team 01",
+    "Team 10"
+   ],
+   [
+    "Team 01",
+    "Team 11"
+   ],
+   [
+    "Team 01",
+    "Team 12"
+   ],
+   [
+    "Team 01",
+    "Team 13"
+   ],
+   [
+    "Team 01",
+    "Team 14"
+   ],
+   [
+    "Team 01",
+    "Team 15"
+   ],
+   [
+    "Team 02",
+    "Team 04"
+   ],
+   [
+    "Team 02",
+    "Team 05"
+   ],
+   [
+    "Team 02",
+    "Team 06"
+   ],
+   [
+    "Team 02",
+    "Team 07"
+   ],
+   [
+    "Team 02",
+    "Team 08"
+   ],
+   [
+    "Team 02",
+    "Team 09"
+   ],
+   [
+    "Team 02",
+    "Team 10"
+   ],
+   [
+    "Team 02",
+    "Team 11"
+   ],
+   [
+    "Team 02",
+    "Team 12"
+   ],
+   [
+    "Team 02",
+    "Team 13"
+   ],
+   [
+    "Team 02",
+    "Team 14"
+   ],
+   [
+    "Team 02",
+    "Team 15"
+   ],
+   [
+    "Team 03",
+    "Team 04"
+   ],
+   [
+    "Team 03",
+    "Team 05"
+   ],
+   [
+    "Team 03",
+    "Team 06"
+   ],
+   [
+    "Team 03",
+    "Team 07"
+   ],
+   [
+    "Team 03",
+    "Team 08"
+   ],
+   [
+    "Team 03",
+    "Team 09"
+   ],
+   [
+    "Team 03",
+    "Team 10"
+   ],
+   [
+    "Team 03",
+    "Team 11"
+   ],
+   [
+    "Team 03",
+    "Team 12"
+   ],
+   [
+    "Team 03",
+    "Team 13"
+   ],
+   [
+    "Team 03",
+    "Team 14"
+   ],
+   [
+    "Team 03",
+    "Team 15"
+   ],
+   [
+    "Team 04",
+    "Team 07"
+   ],
+   [
+    "Team 04",
+    "Team 08"
+   ],
+   [
+    "Team 04",
+    "Team 09"
+   ],
+   [
+    "Team 04",
+    "Team 10"
+   ],
+   [
+    "Team 04",
+    "Team 11"
+   ],
+   [
+    "Team 04",
+    "Team 12"
+   ],
+   [
+    "Team 04",
+    "Team 13"
+   ],
+   [
+    "Team 04",
+    "Team 14"
+   ],
+   [
+    "Team 04",
+    "Team 15"
+   ],
+   [
+    "Team 05",
+    "Team 06"
+   ],
+   [
+    "Team 05",
+    "Team 08"
+   ],
+   [
+    "Team 05",
+    "Team 09"
+   ],
+   [
+    "Team 05",
+    "Team 10"
+   ],
+   [
+    "Team 05",
+    "Team 11"
+   ],
+   [
+    "Team 05",
+    "Team 12"
+   ],
+   [
+    "Team 05",
+    "Team 13"
+   ],
+   [
+    "Team 05",
+    "Team 14"
+   ],
+   [
+    "Team 05",
+    "Team 15"
+   ],
+   [
+    "Team 06",
+    "Team 08"
+   ],
+   [
+    "Team 06",
+    "Team 09"
+   ],
+   [
+    "Team 06",
+    "Team 10"
+   ],
+   [
+    "Team 06",
+    "Team 11"
+   ],
+   [
+    "Team 06",
+    "Team 12"
+   ],
+   [
+    "Team 06",
+    "Team 13"
+   ],
+   [
+    "Team 06",
+    "Team 14"
+   ],
+   [
+    "Team 06",
+    "Team 15"
+   ],
+   [
+    "Team 07",
+    "Team 08"
+   ],
+   [
+    "Team 07",
+    "Team 09"
+   ],
+   [
+    "Team 07",
+    "Team 10"
+   ],
+   [
+    "Team 07",
+    "Team 11"
+   ],
+   [
+    "Team 07",
+    "Team 12"
+   ],
+   [
+    "Team 07",
+    "Team 13"
+   ],
+   [
+    "Team 07",
+    "Team 14"
+   ],
+   [
+    "Team 07",
+    "Team 15"
+   ],
+   [
+    "Team 08",
+    "Team 11"
+   ],
+   [
+    "Team 08",
+    "Team 12"
+   ],
+   [
+    "Team 08",
+    "Team 13"
+   ],
+   [
+    "Team 08",
+    "Team 14"
+   ],
+   [
+    "Team 08",
+    "Team 15"
+   ],
+   [
+    "Team 09",
+    "Team 10"
+   ],
+   [
+    "Team 09",
+    "Team 12"
+   ],
+   [
+    "Team 09",
+    "Team 13"
+   ],
+   [
+    "Team 09",
+    "Team 14"
+   ],
+   [
+    "Team 09",
+    "Team 15"
+   ],
+   [
+    "Team 10",
+    "Team 12"
+   ],
+   [
+    "Team 10",
+    "Team 13"
+   ],
+   [
+    "Team 10",
+    "Team 14"
+   ],
+   [
+    "Team 10",
+    "Team 15"
+   ],
+   [
+    "Team 11",
+    "Team 12"
+   ],
+   [
+    "Team 11",
+    "Team 13"
+   ],
+   [
+    "Team 11",
+    "Team 14"
+   ],
+   [
+    "Team 11",
+    "Team 15"
+   ],
+   [
+    "Team 12",
+    "Team 15"
+   ],
+   [
+    "Team 13",
+    "Team 14"
+   ]
+  ],
+  "notes": [
+   "104 von 120 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
+  ],
+  "warnings": [
+   "3 Pausen hintereinander bei Team 00, Team 01, Team 02, Team 03, Team 04, Team 05, Team 06, Team 07, Team 08, Team 09, Team 10, Team 11, Team 12, Team 13, Team 14, Team 15 (Ziel: höchstens 2); mit dieser Mannschafts- und Feldzahl nicht besser darstellbar."
+  ]
+ },
+ {
+  "name": "vereinsduelle_erlaubt",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 120,
+    "fields": 2,
+    "same_club_allowed": true,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 8,
+  "windowSlots": 4,
+  "capacity": 16,
+  "gameCount": 6,
+  "usedSlots": 3,
+  "pairingsTotal": 6,
+  "maxBreakStreak": 1,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "TV Musterstadt II",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim I",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim II",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 5,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 6,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim I",
+    "label": "10:42–10:52"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:14–10:24",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:28–10:38",
+    "games": []
+   },
+   {
+    "number": 4,
+    "label": "10:42–10:52",
+    "games": [
+     5,
+     6
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 3,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   }
+  ],
+  "unscheduledPairs": [],
+  "notes": [
+   "Zu wenige Teams für die Turnierdauer: 6 mögliche Paarungen, 16 Plätze. Das Turnier endet entsprechend früher.",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
+   "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
+  ],
+  "warnings": []
+ },
+ {
+  "name": "ohne_mindestpausen",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II",
+    "HSG Nordwind",
+    "TuS Sonnenau",
+    "SG Lindental"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 8,
+    "break_minutes": 2,
+    "total_duration_minutes": 100,
+    "fields": 2,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 0,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 10,
+  "windowSlots": 10,
+  "capacity": 20,
+  "gameCount": 19,
+  "usedSlots": 10,
+  "pairingsTotal": 19,
+  "maxBreakStreak": 2,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "SG Lindental",
+    "label": "10:00–10:08"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "TuS Sonnenau",
+    "label": "10:00–10:08"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:10–10:18"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "HSG Nordwind",
+    "label": "10:10–10:18"
+   },
+   {
+    "number": 5,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SG Lindental",
+    "label": "10:20–10:28"
+   },
+   {
+    "number": 6,
+    "slot": 3,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "TuS Sonnenau",
+    "label": "10:20–10:28"
+   },
+   {
+    "number": 7,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "HSG Nordwind",
+    "label": "10:30–10:38"
+   },
+   {
+    "number": 8,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SG Lindental",
+    "label": "10:30–10:38"
+   },
+   {
+    "number": 9,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim I",
+    "label": "10:40–10:48"
+   },
+   {
+    "number": 10,
+    "slot": 5,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim II",
+    "label": "10:40–10:48"
+   },
+   {
+    "number": 11,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "TuS Sonnenau",
+    "label": "10:50–10:58"
+   },
+   {
+    "number": 12,
+    "slot": 6,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "SG Lindental",
+    "label": "10:50–10:58"
+   },
+   {
+    "number": 13,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim I",
+    "label": "11:00–11:08"
+   },
+   {
+    "number": 14,
+    "slot": 7,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "TuS Sonnenau",
+    "label": "11:00–11:08"
+   },
+   {
+    "number": 15,
+    "slot": 8,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim II",
+    "teamB": "HSG Nordwind",
+    "label": "11:10–11:18"
+   },
+   {
+    "number": 16,
+    "slot": 8,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SG Lindental",
+    "label": "11:10–11:18"
+   },
+   {
+    "number": 17,
+    "slot": 9,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "TuS Sonnenau",
+    "label": "11:20–11:28"
+   },
+   {
+    "number": 18,
+    "slot": 9,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "HSG Nordwind",
+    "label": "11:20–11:28"
+   },
+   {
+    "number": 19,
+    "slot": 10,
+    "fieldNo": 1,
+    "teamA": "TuS Sonnenau",
+    "teamB": "SG Lindental",
+    "label": "11:30–11:38"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:08",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:10–10:18",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:20–10:28",
+    "games": [
+     5,
+     6
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:30–10:38",
+    "games": [
+     7,
+     8
+    ]
+   },
+   {
+    "number": 5,
+    "label": "10:40–10:48",
+    "games": [
+     9,
+     10
+    ]
+   },
+   {
+    "number": 6,
+    "label": "10:50–10:58",
+    "games": [
+     11,
+     12
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:00–11:08",
+    "games": [
+     13,
+     14
+    ]
+   },
+   {
+    "number": 8,
+    "label": "11:10–11:18",
+    "games": [
+     15,
+     16
+    ]
+   },
+   {
+    "number": 9,
+    "label": "11:20–11:28",
+    "games": [
+     17,
+     18
+    ]
+   },
+   {
+    "number": 10,
+    "label": "11:30–11:38",
+    "games": [
+     19
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     1,
+     3,
+     6,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3,
+     6,
+     8,
+     10
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 5,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     1,
+     4,
+     7,
+     9,
+     10
+    ]
+   },
+   {
+    "name": "HSG Nordwind",
+    "club": "HSG Nordwind",
+    "played": 6,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3,
+     5,
+     7,
+     10
+    ]
+   },
+   {
+    "name": "TuS Sonnenau",
+    "club": "TuS Sonnenau",
+    "played": 6,
+    "breaks": 4,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     2,
+     4,
+     5,
+     8
+    ]
+   },
+   {
+    "name": "SG Lindental",
+    "club": "SG Lindental",
+    "played": 6,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     5,
+     7,
+     9
+    ]
+   }
+  ],
+  "unscheduledPairs": [],
+  "notes": [
+   "Zu wenige Teams für die Turnierdauer: 19 mögliche Paarungen, 20 Plätze. Das Turnier endet entsprechend früher.",
+   "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
+  ],
+  "warnings": []
+ },
+ {
+  "name": "zwei_mindestpausen_streng",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II",
+    "HSG Nordwind",
+    "TuS Sonnenau",
+    "SG Lindental"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 5,
+    "total_duration_minutes": 120,
+    "fields": 2,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 2,
+    "max_breaks_in_a_row": 1,
+    "seed": null
+   }
+  },
+  "plannedSlots": 8,
+  "windowSlots": 8,
+  "capacity": 16,
+  "gameCount": 16,
+  "usedSlots": 8,
+  "pairingsTotal": 19,
+  "maxBreakStreak": 2,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "SG Lindental",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "TuS Sonnenau",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "10:15–10:25"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "HSG Nordwind",
+    "label": "10:15–10:25"
+   },
+   {
+    "number": 5,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SG Lindental",
+    "label": "10:30–10:40"
+   },
+   {
+    "number": 6,
+    "slot": 3,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "TuS Sonnenau",
+    "label": "10:30–10:40"
+   },
+   {
+    "number": 7,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "HSG Nordwind",
+    "label": "10:45–10:55"
+   },
+   {
+    "number": 8,
+    "slot": 4,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SG Lindental",
+    "label": "10:45–10:55"
+   },
+   {
+    "number": 9,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim I",
+    "label": "11:00–11:10"
+   },
+   {
+    "number": 10,
+    "slot": 5,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim II",
+    "label": "11:00–11:10"
+   },
+   {
+    "number": 11,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "TuS Sonnenau",
+    "label": "11:15–11:25"
+   },
+   {
+    "number": 12,
+    "slot": 6,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "SG Lindental",
+    "label": "11:15–11:25"
+   },
+   {
+    "number": 13,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt II",
+    "teamB": "SV Beispielheim I",
+    "label": "11:30–11:40"
+   },
+   {
+    "number": 14,
+    "slot": 7,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "TuS Sonnenau",
+    "label": "11:30–11:40"
+   },
+   {
+    "number": 15,
+    "slot": 8,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim II",
+    "teamB": "HSG Nordwind",
+    "label": "11:45–11:55"
+   },
+   {
+    "number": 16,
+    "slot": 8,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SG Lindental",
+    "label": "11:45–11:55"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:15–10:25",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:30–10:40",
+    "games": [
+     5,
+     6
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:45–10:55",
+    "games": [
+     7,
+     8
+    ]
+   },
+   {
+    "number": 5,
+    "label": "11:00–11:10",
+    "games": [
+     9,
+     10
+    ]
+   },
+   {
+    "number": 6,
+    "label": "11:15–11:25",
+    "games": [
+     11,
+     12
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:30–11:40",
+    "games": [
+     13,
+     14
+    ]
+   },
+   {
+    "number": 8,
+    "label": "11:45–11:55",
+    "games": [
+     15,
+     16
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3,
+     6
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 4,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 4,
+    "breaks": 4,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     4,
+     7
+    ]
+   },
+   {
+    "name": "HSG Nordwind",
+    "club": "HSG Nordwind",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3,
+     5,
+     7
+    ]
+   },
+   {
+    "name": "TuS Sonnenau",
+    "club": "TuS Sonnenau",
+    "played": 4,
+    "breaks": 4,
+    "longestBreakRun": 2,
+    "pauseSlots": [
+     2,
+     4,
+     5,
+     8
+    ]
+   },
+   {
+    "name": "SG Lindental",
+    "club": "SG Lindental",
+    "played": 5,
+    "breaks": 3,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2,
+     5,
+     7
+    ]
+   }
+  ],
+  "unscheduledPairs": [
+   [
+    "SV Beispielheim I",
+    "HSG Nordwind"
+   ],
+   [
+    "TV Musterstadt II",
+    "TuS Sonnenau"
+   ],
+   [
+    "TuS Sonnenau",
+    "SG Lindental"
+   ]
+  ],
+  "notes": [
+   "3 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "Jede Mannschaft hat mindestens 2 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
+  ],
+  "warnings": [
+   "2 Pausen hintereinander bei TuS Sonnenau (Ziel: höchstens 1); mit dieser Mannschafts- und Feldzahl nicht besser darstellbar."
+  ]
+ },
+ {
+  "name": "kurzes_turnier",
+  "input": {
+   "teams": [
+    "TV Musterstadt I",
+    "TV Musterstadt II",
+    "SV Beispielheim I",
+    "SV Beispielheim II",
+    "HSG Nordwind",
+    "TuS Sonnenau",
+    "SG Lindental"
+   ],
+   "start": "2027-06-12T14:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 45,
+    "fields": 2,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 0,
+    "max_breaks_in_a_row": 0,
+    "seed": null
+   }
+  },
+  "plannedSlots": 3,
+  "windowSlots": 3,
+  "capacity": 6,
+  "gameCount": 6,
+  "usedSlots": 3,
+  "pairingsTotal": 19,
+  "maxBreakStreak": 1,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "HSG Nordwind",
+    "teamB": "SG Lindental",
+    "label": "14:00–14:10"
+   },
+   {
+    "number": 2,
+    "slot": 1,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim I",
+    "teamB": "TuS Sonnenau",
+    "label": "14:00–14:10"
+   },
+   {
+    "number": 3,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "TV Musterstadt I",
+    "teamB": "SV Beispielheim II",
+    "label": "14:14–14:24"
+   },
+   {
+    "number": 4,
+    "slot": 2,
+    "fieldNo": 2,
+    "teamA": "TV Musterstadt II",
+    "teamB": "HSG Nordwind",
+    "label": "14:14–14:24"
+   },
+   {
+    "number": 5,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "SV Beispielheim I",
+    "teamB": "SG Lindental",
+    "label": "14:28–14:38"
+   },
+   {
+    "number": 6,
+    "slot": 3,
+    "fieldNo": 2,
+    "teamA": "SV Beispielheim II",
+    "teamB": "TuS Sonnenau",
+    "label": "14:28–14:38"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "14:00–14:10",
+    "games": [
+     1,
+     2
+    ]
+   },
+   {
+    "number": 2,
+    "label": "14:14–14:24",
+    "games": [
+     3,
+     4
+    ]
+   },
+   {
+    "number": 3,
+    "label": "14:28–14:38",
+    "games": [
+     5,
+     6
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "TV Musterstadt I",
+    "club": "TV Musterstadt",
+    "played": 1,
+    "breaks": 2,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3
+    ]
+   },
+   {
+    "name": "TV Musterstadt II",
+    "club": "TV Musterstadt",
+    "played": 1,
+    "breaks": 2,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1,
+     3
+    ]
+   },
+   {
+    "name": "SV Beispielheim I",
+    "club": "SV Beispielheim",
+    "played": 2,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2
+    ]
+   },
+   {
+    "name": "SV Beispielheim II",
+    "club": "SV Beispielheim",
+    "played": 2,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     1
+    ]
+   },
+   {
+    "name": "HSG Nordwind",
+    "club": "HSG Nordwind",
+    "played": 2,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     3
+    ]
+   },
+   {
+    "name": "TuS Sonnenau",
+    "club": "TuS Sonnenau",
+    "played": 2,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2
+    ]
+   },
+   {
+    "name": "SG Lindental",
+    "club": "SG Lindental",
+    "played": 2,
+    "breaks": 1,
+    "longestBreakRun": 1,
+    "pauseSlots": [
+     2
+    ]
+   }
+  ],
+  "unscheduledPairs": [
+   [
+    "HSG Nordwind",
+    "TuS Sonnenau"
+   ],
+   [
+    "SV Beispielheim I",
+    "HSG Nordwind"
+   ],
+   [
+    "SV Beispielheim II",
+    "HSG Nordwind"
+   ],
+   [
+    "SV Beispielheim II",
+    "SG Lindental"
+   ],
+   [
+    "TV Musterstadt I",
+    "HSG Nordwind"
+   ],
+   [
+    "TV Musterstadt I",
+    "SG Lindental"
+   ],
+   [
+    "TV Musterstadt I",
+    "SV Beispielheim I"
+   ],
+   [
+    "TV Musterstadt I",
+    "TuS Sonnenau"
+   ],
+   [
+    "TV Musterstadt II",
+    "SG Lindental"
+   ],
+   [
+    "TV Musterstadt II",
+    "SV Beispielheim I"
+   ],
+   [
+    "TV Musterstadt II",
+    "SV Beispielheim II"
+   ],
+   [
+    "TV Musterstadt II",
+    "TuS Sonnenau"
+   ],
+   [
+    "TuS Sonnenau",
+    "SG Lindental"
+   ]
+  ],
+  "notes": [
+   "13 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar)."
+  ],
+  "warnings": []
+ },
+ {
+  "name": "lange_pausen_zwangslaeufig",
+  "input": {
+   "teams": [
+    "Team 00",
+    "Team 01",
+    "Team 02",
+    "Team 03",
+    "Team 04",
+    "Team 05",
+    "Team 06",
+    "Team 07",
+    "Team 08",
+    "Team 09",
+    "Team 10",
+    "Team 11",
+    "Team 12",
+    "Team 13",
+    "Team 14",
+    "Team 15",
+    "Team 16",
+    "Team 17",
+    "Team 18",
+    "Team 19"
+   ],
+   "start": "2027-06-12T10:00",
+   "settings": {
+    "game_duration_minutes": 10,
+    "break_minutes": 4,
+    "total_duration_minutes": 120,
+    "fields": 1,
+    "same_club_allowed": false,
+    "min_breaks_per_team": 1,
+    "max_breaks_in_a_row": 2,
+    "seed": null
+   }
+  },
+  "plannedSlots": 8,
+  "windowSlots": 8,
+  "capacity": 8,
+  "gameCount": 8,
+  "usedSlots": 8,
+  "pairingsTotal": 190,
+  "maxBreakStreak": 8,
+  "games": [
+   {
+    "number": 1,
+    "slot": 1,
+    "fieldNo": 1,
+    "teamA": "Team 00",
+    "teamB": "Team 01",
+    "label": "10:00–10:10"
+   },
+   {
+    "number": 2,
+    "slot": 2,
+    "fieldNo": 1,
+    "teamA": "Team 02",
+    "teamB": "Team 03",
+    "label": "10:14–10:24"
+   },
+   {
+    "number": 3,
+    "slot": 3,
+    "fieldNo": 1,
+    "teamA": "Team 04",
+    "teamB": "Team 05",
+    "label": "10:28–10:38"
+   },
+   {
+    "number": 4,
+    "slot": 4,
+    "fieldNo": 1,
+    "teamA": "Team 06",
+    "teamB": "Team 07",
+    "label": "10:42–10:52"
+   },
+   {
+    "number": 5,
+    "slot": 5,
+    "fieldNo": 1,
+    "teamA": "Team 08",
+    "teamB": "Team 09",
+    "label": "10:56–11:06"
+   },
+   {
+    "number": 6,
+    "slot": 6,
+    "fieldNo": 1,
+    "teamA": "Team 10",
+    "teamB": "Team 11",
+    "label": "11:10–11:20"
+   },
+   {
+    "number": 7,
+    "slot": 7,
+    "fieldNo": 1,
+    "teamA": "Team 12",
+    "teamB": "Team 13",
+    "label": "11:24–11:34"
+   },
+   {
+    "number": 8,
+    "slot": 8,
+    "fieldNo": 1,
+    "teamA": "Team 14",
+    "teamB": "Team 15",
+    "label": "11:38–11:48"
+   }
+  ],
+  "slots": [
+   {
+    "number": 1,
+    "label": "10:00–10:10",
+    "games": [
+     1
+    ]
+   },
+   {
+    "number": 2,
+    "label": "10:14–10:24",
+    "games": [
+     2
+    ]
+   },
+   {
+    "number": 3,
+    "label": "10:28–10:38",
+    "games": [
+     3
+    ]
+   },
+   {
+    "number": 4,
+    "label": "10:42–10:52",
+    "games": [
+     4
+    ]
+   },
+   {
+    "number": 5,
+    "label": "10:56–11:06",
+    "games": [
+     5
+    ]
+   },
+   {
+    "number": 6,
+    "label": "11:10–11:20",
+    "games": [
+     6
+    ]
+   },
+   {
+    "number": 7,
+    "label": "11:24–11:34",
+    "games": [
+     7
+    ]
+   },
+   {
+    "number": 8,
+    "label": "11:38–11:48",
+    "games": [
+     8
+    ]
+   }
+  ],
+  "teamStats": [
+   {
+    "name": "Team 00",
+    "club": "Team 00",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 7,
+    "pauseSlots": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 01",
+    "club": "Team 01",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 7,
+    "pauseSlots": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 02",
+    "club": "Team 02",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 6,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 03",
+    "club": "Team 03",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 6,
+    "pauseSlots": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 04",
+    "club": "Team 04",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 5,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 05",
+    "club": "Team 05",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 5,
+    "pauseSlots": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 06",
+    "club": "Team 06",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 4,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 07",
+    "club": "Team 07",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 4,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 08",
+    "club": "Team 08",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 4,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 09",
+    "club": "Team 09",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 4,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 10",
+    "club": "Team 10",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 5,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 11",
+    "club": "Team 11",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 5,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 12",
+    "club": "Team 12",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 6,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "Team 13",
+    "club": "Team 13",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 6,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "name": "Team 14",
+    "club": "Team 14",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 7,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Team 15",
+    "club": "Team 15",
+    "played": 1,
+    "breaks": 7,
+    "longestBreakRun": 7,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Team 16",
+    "club": "Team 16",
+    "played": 0,
+    "breaks": 8,
+    "longestBreakRun": 8,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 17",
+    "club": "Team 17",
+    "played": 0,
+    "breaks": 8,
+    "longestBreakRun": 8,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 18",
+    "club": "Team 18",
+    "played": 0,
+    "breaks": 8,
+    "longestBreakRun": 8,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "name": "Team 19",
+    "club": "Team 19",
+    "played": 0,
+    "breaks": 8,
+    "longestBreakRun": 8,
+    "pauseSlots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  ],
+  "unscheduledPairs": [
+   [
+    "Team 00",
+    "Team 02"
+   ],
+   [
+    "Team 00",
+    "Team 03"
+   ],
+   [
+    "Team 00",
+    "Team 04"
+   ],
+   [
+    "Team 00",
+    "Team 05"
+   ],
+   [
+    "Team 00",
+    "Team 06"
+   ],
+   [
+    "Team 00",
+    "Team 07"
+   ],
+   [
+    "Team 00",
+    "Team 08"
+   ],
+   [
+    "Team 00",
+    "Team 09"
+   ],
+   [
+    "Team 00",
+    "Team 10"
+   ],
+   [
+    "Team 00",
+    "Team 11"
+   ],
+   [
+    "Team 00",
+    "Team 12"
+   ],
+   [
+    "Team 00",
+    "Team 13"
+   ],
+   [
+    "Team 00",
+    "Team 14"
+   ],
+   [
+    "Team 00",
+    "Team 15"
+   ],
+   [
+    "Team 00",
+    "Team 16"
+   ],
+   [
+    "Team 00",
+    "Team 17"
+   ],
+   [
+    "Team 00",
+    "Team 18"
+   ],
+   [
+    "Team 00",
+    "Team 19"
+   ],
+   [
+    "Team 01",
+    "Team 02"
+   ],
+   [
+    "Team 01",
+    "Team 03"
+   ],
+   [
+    "Team 01",
+    "Team 04"
+   ],
+   [
+    "Team 01",
+    "Team 05"
+   ],
+   [
+    "Team 01",
+    "Team 06"
+   ],
+   [
+    "Team 01",
+    "Team 07"
+   ],
+   [
+    "Team 01",
+    "Team 08"
+   ],
+   [
+    "Team 01",
+    "Team 09"
+   ],
+   [
+    "Team 01",
+    "Team 10"
+   ],
+   [
+    "Team 01",
+    "Team 11"
+   ],
+   [
+    "Team 01",
+    "Team 12"
+   ],
+   [
+    "Team 01",
+    "Team 13"
+   ],
+   [
+    "Team 01",
+    "Team 14"
+   ],
+   [
+    "Team 01",
+    "Team 15"
+   ],
+   [
+    "Team 01",
+    "Team 16"
+   ],
+   [
+    "Team 01",
+    "Team 17"
+   ],
+   [
+    "Team 01",
+    "Team 18"
+   ],
+   [
+    "Team 01",
+    "Team 19"
+   ],
+   [
+    "Team 02",
+    "Team 04"
+   ],
+   [
+    "Team 02",
+    "Team 05"
+   ],
+   [
+    "Team 02",
+    "Team 06"
+   ],
+   [
+    "Team 02",
+    "Team 07"
+   ],
+   [
+    "Team 02",
+    "Team 08"
+   ],
+   [
+    "Team 02",
+    "Team 09"
+   ],
+   [
+    "Team 02",
+    "Team 10"
+   ],
+   [
+    "Team 02",
+    "Team 11"
+   ],
+   [
+    "Team 02",
+    "Team 12"
+   ],
+   [
+    "Team 02",
+    "Team 13"
+   ],
+   [
+    "Team 02",
+    "Team 14"
+   ],
+   [
+    "Team 02",
+    "Team 15"
+   ],
+   [
+    "Team 02",
+    "Team 16"
+   ],
+   [
+    "Team 02",
+    "Team 17"
+   ],
+   [
+    "Team 02",
+    "Team 18"
+   ],
+   [
+    "Team 02",
+    "Team 19"
+   ],
+   [
+    "Team 03",
+    "Team 04"
+   ],
+   [
+    "Team 03",
+    "Team 05"
+   ],
+   [
+    "Team 03",
+    "Team 06"
+   ],
+   [
+    "Team 03",
+    "Team 07"
+   ],
+   [
+    "Team 03",
+    "Team 08"
+   ],
+   [
+    "Team 03",
+    "Team 09"
+   ],
+   [
+    "Team 03",
+    "Team 10"
+   ],
+   [
+    "Team 03",
+    "Team 11"
+   ],
+   [
+    "Team 03",
+    "Team 12"
+   ],
+   [
+    "Team 03",
+    "Team 13"
+   ],
+   [
+    "Team 03",
+    "Team 14"
+   ],
+   [
+    "Team 03",
+    "Team 15"
+   ],
+   [
+    "Team 03",
+    "Team 16"
+   ],
+   [
+    "Team 03",
+    "Team 17"
+   ],
+   [
+    "Team 03",
+    "Team 18"
+   ],
+   [
+    "Team 03",
+    "Team 19"
+   ],
+   [
+    "Team 04",
+    "Team 06"
+   ],
+   [
+    "Team 04",
+    "Team 07"
+   ],
+   [
+    "Team 04",
+    "Team 08"
+   ],
+   [
+    "Team 04",
+    "Team 09"
+   ],
+   [
+    "Team 04",
+    "Team 10"
+   ],
+   [
+    "Team 04",
+    "Team 11"
+   ],
+   [
+    "Team 04",
+    "Team 12"
+   ],
+   [
+    "Team 04",
+    "Team 13"
+   ],
+   [
+    "Team 04",
+    "Team 14"
+   ],
+   [
+    "Team 04",
+    "Team 15"
+   ],
+   [
+    "Team 04",
+    "Team 16"
+   ],
+   [
+    "Team 04",
+    "Team 17"
+   ],
+   [
+    "Team 04",
+    "Team 18"
+   ],
+   [
+    "Team 04",
+    "Team 19"
+   ],
+   [
+    "Team 05",
+    "Team 06"
+   ],
+   [
+    "Team 05",
+    "Team 07"
+   ],
+   [
+    "Team 05",
+    "Team 08"
+   ],
+   [
+    "Team 05",
+    "Team 09"
+   ],
+   [
+    "Team 05",
+    "Team 10"
+   ],
+   [
+    "Team 05",
+    "Team 11"
+   ],
+   [
+    "Team 05",
+    "Team 12"
+   ],
+   [
+    "Team 05",
+    "Team 13"
+   ],
+   [
+    "Team 05",
+    "Team 14"
+   ],
+   [
+    "Team 05",
+    "Team 15"
+   ],
+   [
+    "Team 05",
+    "Team 16"
+   ],
+   [
+    "Team 05",
+    "Team 17"
+   ],
+   [
+    "Team 05",
+    "Team 18"
+   ],
+   [
+    "Team 05",
+    "Team 19"
+   ],
+   [
+    "Team 06",
+    "Team 08"
+   ],
+   [
+    "Team 06",
+    "Team 09"
+   ],
+   [
+    "Team 06",
+    "Team 10"
+   ],
+   [
+    "Team 06",
+    "Team 11"
+   ],
+   [
+    "Team 06",
+    "Team 12"
+   ],
+   [
+    "Team 06",
+    "Team 13"
+   ],
+   [
+    "Team 06",
+    "Team 14"
+   ],
+   [
+    "Team 06",
+    "Team 15"
+   ],
+   [
+    "Team 06",
+    "Team 16"
+   ],
+   [
+    "Team 06",
+    "Team 17"
+   ],
+   [
+    "Team 06",
+    "Team 18"
+   ],
+   [
+    "Team 06",
+    "Team 19"
+   ],
+   [
+    "Team 07",
+    "Team 08"
+   ],
+   [
+    "Team 07",
+    "Team 09"
+   ],
+   [
+    "Team 07",
+    "Team 10"
+   ],
+   [
+    "Team 07",
+    "Team 11"
+   ],
+   [
+    "Team 07",
+    "Team 12"
+   ],
+   [
+    "Team 07",
+    "Team 13"
+   ],
+   [
+    "Team 07",
+    "Team 14"
+   ],
+   [
+    "Team 07",
+    "Team 15"
+   ],
+   [
+    "Team 07",
+    "Team 16"
+   ],
+   [
+    "Team 07",
+    "Team 17"
+   ],
+   [
+    "Team 07",
+    "Team 18"
+   ],
+   [
+    "Team 07",
+    "Team 19"
+   ],
+   [
+    "Team 08",
+    "Team 10"
+   ],
+   [
+    "Team 08",
+    "Team 11"
+   ],
+   [
+    "Team 08",
+    "Team 12"
+   ],
+   [
+    "Team 08",
+    "Team 13"
+   ],
+   [
+    "Team 08",
+    "Team 14"
+   ],
+   [
+    "Team 08",
+    "Team 15"
+   ],
+   [
+    "Team 08",
+    "Team 16"
+   ],
+   [
+    "Team 08",
+    "Team 17"
+   ],
+   [
+    "Team 08",
+    "Team 18"
+   ],
+   [
+    "Team 08",
+    "Team 19"
+   ],
+   [
+    "Team 09",
+    "Team 10"
+   ],
+   [
+    "Team 09",
+    "Team 11"
+   ],
+   [
+    "Team 09",
+    "Team 12"
+   ],
+   [
+    "Team 09",
+    "Team 13"
+   ],
+   [
+    "Team 09",
+    "Team 14"
+   ],
+   [
+    "Team 09",
+    "Team 15"
+   ],
+   [
+    "Team 09",
+    "Team 16"
+   ],
+   [
+    "Team 09",
+    "Team 17"
+   ],
+   [
+    "Team 09",
+    "Team 18"
+   ],
+   [
+    "Team 09",
+    "Team 19"
+   ],
+   [
+    "Team 10",
+    "Team 12"
+   ],
+   [
+    "Team 10",
+    "Team 13"
+   ],
+   [
+    "Team 10",
+    "Team 14"
+   ],
+   [
+    "Team 10",
+    "Team 15"
+   ],
+   [
+    "Team 10",
+    "Team 16"
+   ],
+   [
+    "Team 10",
+    "Team 17"
+   ],
+   [
+    "Team 10",
+    "Team 18"
+   ],
+   [
+    "Team 10",
+    "Team 19"
+   ],
+   [
+    "Team 11",
+    "Team 12"
+   ],
+   [
+    "Team 11",
+    "Team 13"
+   ],
+   [
+    "Team 11",
+    "Team 14"
+   ],
+   [
+    "Team 11",
+    "Team 15"
+   ],
+   [
+    "Team 11",
+    "Team 16"
+   ],
+   [
+    "Team 11",
+    "Team 17"
+   ],
+   [
+    "Team 11",
+    "Team 18"
+   ],
+   [
+    "Team 11",
+    "Team 19"
+   ],
+   [
+    "Team 12",
+    "Team 14"
+   ],
+   [
+    "Team 12",
+    "Team 15"
+   ],
+   [
+    "Team 12",
+    "Team 16"
+   ],
+   [
+    "Team 12",
+    "Team 17"
+   ],
+   [
+    "Team 12",
+    "Team 18"
+   ],
+   [
+    "Team 12",
+    "Team 19"
+   ],
+   [
+    "Team 13",
+    "Team 14"
+   ],
+   [
+    "Team 13",
+    "Team 15"
+   ],
+   [
+    "Team 13",
+    "Team 16"
+   ],
+   [
+    "Team 13",
+    "Team 17"
+   ],
+   [
+    "Team 13",
+    "Team 18"
+   ],
+   [
+    "Team 13",
+    "Team 19"
+   ],
+   [
+    "Team 14",
+    "Team 16"
+   ],
+   [
+    "Team 14",
+    "Team 17"
+   ],
+   [
+    "Team 14",
+    "Team 18"
+   ],
+   [
+    "Team 14",
+    "Team 19"
+   ],
+   [
+    "Team 15",
+    "Team 16"
+   ],
+   [
+    "Team 15",
+    "Team 17"
+   ],
+   [
+    "Team 15",
+    "Team 18"
+   ],
+   [
+    "Team 15",
+    "Team 19"
+   ],
+   [
+    "Team 16",
+    "Team 17"
+   ],
+   [
+    "Team 16",
+    "Team 18"
+   ],
+   [
+    "Team 16",
+    "Team 19"
+   ],
+   [
+    "Team 17",
+    "Team 18"
+   ],
+   [
+    "Team 17",
+    "Team 19"
+   ],
+   [
+    "Team 18",
+    "Team 19"
+   ]
+  ],
+  "notes": [
+   "182 von 190 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
+  ],
+  "warnings": [
+   "8 Pausen hintereinander bei Team 16, Team 17, Team 18, Team 19 (Ziel: höchstens 2); mit dieser Mannschafts- und Feldzahl nicht besser darstellbar."
+  ]
+ }
+]
