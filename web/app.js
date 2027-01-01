@@ -144,7 +144,7 @@
       return "pause_minuten darf nicht negativ sein";
     }
     if (!Number.isFinite(config.totalDurationMinutes) || config.totalDurationMinutes <= 0) {
-      return "turnierdauer_minuten muss > 0 sein";
+      return "verfuegbare_zeit_minuten muss > 0 sein";
     }
     if (!Number.isFinite(config.minBreaksPerTeam) || config.minBreaksPerTeam < 0) {
       return "min_pausen_pro_team darf nicht negativ sein";
@@ -154,7 +154,7 @@
     }
     if (config.gameDurationMinutes + config.breakMinutes > config.totalDurationMinutes) {
       return (
-        "Spieldauer + Pause ist länger als die gesamte Turnierdauer (" +
+        "Spieldauer + Pause ist länger als die verfügbare Zeit (" +
         config.gameDurationMinutes +
         "+" +
         config.breakMinutes +
@@ -205,7 +205,7 @@
           schedule.breakDuration +
           " Min. Pause · " +
           schedule.fields +
-          " Feld(er) · Turnierdauer " +
+          " Feld(er) · verfügbare Zeit " +
           schedule.totalDuration +
           " Min."
       )
@@ -442,8 +442,63 @@
     plan.appendChild(summary);
   }
 
+  /* ------------------------------------------------------ Live-Hinweis Zeit */
+  function updateDurationHint() {
+    const node = document.getElementById("hint-dauer");
+    const textNode = document.getElementById("hint-dauer-text");
+    if (!node || !textNode) return;
+    const game = number("f-spieldauer");
+    const pause = number("f-pause");
+    const total = number("f-turnierdauer");
+    const fields = number("f-felder");
+    if (
+      !Number.isFinite(game) || game <= 0 ||
+      !Number.isFinite(pause) || pause < 0 ||
+      !Number.isFinite(total) || total <= 0 ||
+      !Number.isFinite(fields) || fields < 1
+    ) {
+      textNode.textContent = "Bitte Spieldauer, Pause, verfügbare Zeit und Felder ausfüllen.";
+      node.className = "live-hint warn";
+      return;
+    }
+    const slot = game + pause;
+    const slots = Math.max(1, Math.floor((total + pause) / slot));
+    const capacity = slots * fields;
+    let text = slots + " Zeitfenster · " + capacity + (capacity === 1 ? " Spielplatz" : " Spielplätze");
+    let warn = false;
+    const names = TurnierConfig.parseTeamList(value("f-teams"));
+    if (names.length < 2) {
+      text += " · für Paarungen fehlen Mannschaften";
+    } else {
+      const teams = TurnierPlaner.buildTeams(names);
+      const pairs = TurnierPlaner.allowedPairs(teams, checked("f-verein")).length;
+      if (pairs === 0) {
+        text += " · keine erlaubte Paarung (Vereinsregel)";
+        warn = true;
+      } else {
+        const games = Math.min(capacity, pairs);
+        text += " · " + pairs + " erlaubte Paarungen → " + games + " Spiele";
+        if (games < pairs) {
+          const missing = pairs - games;
+          text += " (" + missing + (missing === 1 ? " Paarung passt" : " Paarungen passen") + " nicht)";
+          warn = true;
+        } else {
+          text += " (alle Paarungen passen)";
+        }
+        const start = startMinutes(value("f-startzeit") || "10:00");
+        if (start !== null && games > 0) {
+          const usedSlots = Math.min(slots, Math.ceil(games / fields));
+          text += " · Ende " + TurnierPlaner.formatMinutes(start + usedSlots * slot - pause) + " Uhr";
+        }
+      }
+    }
+    textNode.textContent = text;
+    node.className = warn ? "live-hint warn" : "live-hint";
+  }
+
   /* ------------------------------------------------------------- Ablauf */
   function generate(options) {
+    updateDurationHint();
     const config = readForm();
     const problem = validate(config);
     if (problem) {
@@ -536,7 +591,7 @@
   function exportYaml() {
     const text = TurnierConfig.toConfigYaml(readForm());
     field("f-yaml").value = text;
-    showMessage("YAML erzeugt – kann direkt als config.yaml gespeichert und mit dem CLI genutzt werden.", "ok");
+    showMessage("YAML erzeugt – kann als Datei gespeichert und hier jederzeit wieder eingefügt werden.", "ok");
     field("f-yaml").focus();
     field("f-yaml").select();
   }
@@ -546,20 +601,31 @@
     const match = /(?:^|[#&])cfg=([^&]+)/.exec(window.location.hash || "");
     if (!match) return false;
     try {
-      let payload = match[1].replace(/-/g, "+").replace(/_/g, "/");
-      while (payload.length % 4) payload += "=";
-      const binary = window.atob(payload);
-      const bytes = new Uint8Array(binary.length);
-      for (let index = 0; index < binary.length; index += 1) {
-        bytes[index] = binary.charCodeAt(index);
-      }
-      const text = new TextDecoder("utf-8").decode(bytes);
-      writeForm(TurnierConfig.parseConfigYaml(text));
+      writeForm(TurnierConfig.parseConfigYaml(TurnierConfig.decodeHashConfig(match[1])));
       return true;
     } catch (error) {
       showMessage("Einstellungen aus dem Link konnten nicht gelesen werden.", "error");
       return false;
     }
+  }
+
+  /** Beim Öffnen eines Links direkt zur Ausgabe springen. */
+  function focusPlan() {
+    const bar = document.getElementById("output-head");
+    if (!bar) return;
+    if (!bar.hasAttribute("tabindex")) bar.setAttribute("tabindex", "-1");
+    bar.scrollIntoView({ block: "start" });
+    bar.focus({ preventScroll: true });
+  }
+
+  /** Link auf dieses Turnier: YAML der aktuellen Eingaben base64url-kodiert im Fragment. */
+  function currentShareUrl() {
+    const yaml = TurnierConfig.toConfigYaml(readForm());
+    const base =
+      window.location.protocol === "http:" || window.location.protocol === "https:"
+        ? window.location.origin + window.location.pathname
+        : SHARE_URL;
+    return base + "#cfg=" + TurnierConfig.encodeHashConfig(yaml);
   }
 
   /* --------------------------------------------------------------- Start */
@@ -569,6 +635,7 @@
   });
   form.addEventListener("input", function () {
     saveForm();
+    updateDurationHint();
   });
   form.addEventListener("change", function () {
     saveForm();
@@ -591,7 +658,83 @@
   document.getElementById("btn-yaml-apply").addEventListener("click", applyYaml);
   document.getElementById("btn-yaml-export").addEventListener("click", exportYaml);
 
+  /* ------------------------------------------------- Share-Link kopieren */
+  const SHARE_URL = "https://andih.github.io/turnierplaner/";
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      try {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.top = "-1000px";
+        document.body.appendChild(area);
+        area.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(area);
+        if (ok) resolve();
+        else reject(new Error("Kopieren nicht möglich"));
+      } catch (error) {
+        reject(error);
+      }
+    });
+  }
+
+  const copyButton = document.getElementById("btn-copy-link");
+  if (copyButton) {
+    copyButton.addEventListener("click", function () {
+      const label = document.getElementById("btn-copy-link-label");
+      copyText(SHARE_URL)
+        .then(function () {
+          if (label) label.textContent = "Link kopiert";
+        })
+        .catch(function () {
+          if (label) label.textContent = "Bitte Adresse markieren";
+        })
+        .then(function () {
+          window.setTimeout(function () {
+            if (label) label.textContent = "Link kopieren";
+          }, 2000);
+        });
+    });
+  }
+
+  /* ------------------------------------------------------ Turnier teilen */
+  const shareButton = document.getElementById("btn-share");
+  if (shareButton) {
+    shareButton.addEventListener("click", function () {
+      const label = document.getElementById("btn-share-label");
+      if (!generate({ quiet: true })) return;
+      copyText(currentShareUrl())
+        .then(function () {
+          if (label) label.textContent = "Link kopiert";
+        })
+        .catch(function () {
+          showMessage("Link konnte nicht kopiert werden – bitte aus der Adresszeile übernehmen.", "error");
+        })
+        .then(function () {
+          window.setTimeout(function () {
+            if (label) label.textContent = "Turnier teilen";
+          }, 2000);
+        });
+    });
+  }
+
+  /* Fragezeichen-Erklärungen für Screenreader beschriften */
+  document.querySelectorAll(".help").forEach(function (node) {
+    const tip = node.getAttribute("data-tip");
+    if (tip) node.setAttribute("aria-label", "Erklärung: " + tip);
+  });
+
   restoreForm();
-  applyHashConfig();
+  const openedFromLink = applyHashConfig();
   generate();
+  if (openedFromLink) {
+    // nach dem ersten Layout springen, sonst schiebt der Browser den Fragment-Sprung dazwischen
+    window.requestAnimationFrame(focusPlan);
+  }
 })();

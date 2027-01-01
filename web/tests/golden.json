@@ -364,7 +364,7 @@
   ],
   "unscheduledPairs": [],
   "notes": [
-   "Zu wenige Teams für die Turnierdauer: 19 mögliche Paarungen, 20 Plätze. Das Turnier endet entsprechend früher.",
+   "Zu wenig Teams, um die verfügbare Zeit voll auszufüllen: 19 mögliche Paarungen, 20 Plätze. Das Turnier endet entsprechend früher.",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
    "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
   ],
@@ -701,7 +701,7 @@
    ]
   ],
   "notes": [
-   "3 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "3 von 19 möglichen Paarungen passen nicht in die verfügbare Zeit (bzw. sind mit der Pausen-Regel nicht vereinbar).",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
    "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
   ],
@@ -1033,7 +1033,7 @@
   ],
   "unscheduledPairs": [],
   "notes": [
-   "Zu wenige Teams für die Turnierdauer: 19 mögliche Paarungen, 24 Plätze. Das Turnier endet entsprechend früher.",
+   "Zu wenig Teams, um die verfügbare Zeit voll auszufüllen: 19 mögliche Paarungen, 24 Plätze. Das Turnier endet entsprechend früher.",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
    "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
   ],
@@ -1378,7 +1378,7 @@
    ]
   ],
   "notes": [
-   "9 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "9 von 19 möglichen Paarungen passen nicht in die verfügbare Zeit (bzw. sind mit der Pausen-Regel nicht vereinbar).",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
   ],
   "warnings": [
@@ -1538,7 +1538,7 @@
   ],
   "unscheduledPairs": [],
   "notes": [
-   "Zu wenige Teams für die Turnierdauer: 6 mögliche Paarungen, 16 Plätze. Das Turnier endet entsprechend früher.",
+   "Zu wenig Teams, um die verfügbare Zeit voll auszufüllen: 6 mögliche Paarungen, 16 Plätze. Das Turnier endet entsprechend früher.",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
    "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
   ],
@@ -2441,7 +2441,7 @@
    ]
   ],
   "notes": [
-   "104 von 120 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "104 von 120 möglichen Paarungen passen nicht in die verfügbare Zeit (bzw. sind mit der Pausen-Regel nicht vereinbar).",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
   ],
   "warnings": [
@@ -2601,7 +2601,7 @@
   ],
   "unscheduledPairs": [],
   "notes": [
-   "Zu wenige Teams für die Turnierdauer: 6 mögliche Paarungen, 16 Plätze. Das Turnier endet entsprechend früher.",
+   "Zu wenig Teams, um die verfügbare Zeit voll auszufüllen: 6 mögliche Paarungen, 16 Plätze. Das Turnier endet entsprechend früher.",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel).",
    "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
   ],
@@ -2972,7 +2972,7 @@
   ],
   "unscheduledPairs": [],
   "notes": [
-   "Zu wenige Teams für die Turnierdauer: 19 mögliche Paarungen, 20 Plätze. Das Turnier endet entsprechend früher.",
+   "Zu wenig Teams, um die verfügbare Zeit voll auszufüllen: 19 mögliche Paarungen, 20 Plätze. Das Turnier endet entsprechend früher.",
    "Keine Mannschaft pausiert mehr als 2 Zeitfenster hintereinander."
   ],
   "warnings": []
@@ -3308,7 +3308,7 @@
    ]
   ],
   "notes": [
-   "3 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "3 von 19 möglichen Paarungen passen nicht in die verfügbare Zeit (bzw. sind mit der Pausen-Regel nicht vereinbar).",
    "Jede Mannschaft hat mindestens 2 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
   ],
   "warnings": [
@@ -3551,7 +3551,7 @@
    ]
   ],
   "notes": [
-   "13 von 19 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar)."
+   "13 von 19 möglichen Paarungen passen nicht in die verfügbare Zeit (bzw. sind mit der Pausen-Regel nicht vereinbar)."
   ],
   "warnings": []
  },
@@ -4780,7 +4780,7 @@
    ]
   ],
   "notes": [
-   "182 von 190 möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar).",
+   "182 von 190 möglichen Paarungen passen nicht in die verfügbare Zeit (bzw. sind mit der Pausen-Regel nicht vereinbar).",
    "Jede Mannschaft hat mindestens 1 Pause(n) (Zeitfenster des Turniers ohne eigenes Spiel)."
   ],
   "warnings": [

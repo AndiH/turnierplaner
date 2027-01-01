@@ -7,14 +7,16 @@ on:
   workflow_dispatch:
 
 jobs:
-  pytest:
+  website:
     runs-on: ubuntu-latest
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v4
 
-      - name: uv einrichten
-        uses: astral-sh/setup-uv@v5
+      - name: Node einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
 
-      - name: Python-Tests, Website-Vergleich und PDF-Ausgabe prüfen
-        run: uv run pytest -q
+      - name: Planung, YAML-Leser und Werkzeuge prüfen
+        run: node web/tests/run.mjs

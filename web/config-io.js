@@ -1,6 +1,6 @@
 /*
- * Lesen und Schreiben der Turnierkonfiguration (gleiche Struktur wie config.yaml).
- * Wird von der Website und vom Node-Test (web/tests/config_check.mjs) genutzt.
+ * Lesen und Schreiben der Turnierkonfiguration (gleiche Struktur wie config.example.yaml).
+ * Wird von der Website und vom Node-Test (web/tests/config-check.mjs) genutzt.
  */
 (function (root) {
   "use strict";
@@ -54,7 +54,7 @@
     return value;
   }
 
-  /** Turnierkonfiguration aus YAML-Text lesen (Teilmenge von config.yaml). */
+  /** Turnierkonfiguration aus YAML-Text lesen (Teilmenge von config.example.yaml). */
   function parseConfigYaml(text) {
     const root = {};
     const stack = [{ indent: -1, container: root, key: null }];
@@ -94,7 +94,9 @@
 
         const separator = content.indexOf(":");
         if (separator < 0) return;
-        const key = content.slice(0, separator).trim();
+        // Schlüssel können in Anführungszeichen stehen (z. B. in teams.vereine).
+        const key = parseScalar(content.slice(0, separator));
+        if (key === null || key === "") return;
         // Kommentar schon hier entfernen: "hinweise:   # Erklärung" ist kein Wert.
         const rest = splitComment(content.slice(separator + 1)).trim();
         if (!rest) {
@@ -133,7 +135,7 @@
       fields: root.felder == null ? 2 : Number(root.felder),
       gameDurationMinutes: zeit.spieldauer_minuten == null ? 10 : Number(zeit.spieldauer_minuten),
       breakMinutes: zeit.pause_minuten == null ? 4 : Number(zeit.pause_minuten),
-      totalDurationMinutes: zeit.turnierdauer_minuten == null ? 120 : Number(zeit.turnierdauer_minuten),
+      totalDurationMinutes: zeit.verfuegbare_zeit_minuten == null ? 120 : Number(zeit.verfuegbare_zeit_minuten),
       sameClubAllowed: regeln.gleicher_verein_erlaubt === true,
       minBreaksPerTeam: regeln.min_pausen_pro_team == null ? 0 : Number(regeln.min_pausen_pro_team),
       maxBreaksInARow: regeln.max_pausen_in_folge == null ? 2 : Number(regeln.max_pausen_in_folge),
@@ -147,7 +149,7 @@
     return '"' + String(value).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"';
   }
 
-  /** Konfiguration als YAML schreiben (kompatibel zu config.yaml / dem CLI). */
+  /** Konfiguration als YAML schreiben (kompatibel zu config.example.yaml). */
   function toConfigYaml(config) {
     const lines = [];
     lines.push("# Erzeugt mit turnierplaner-web");
@@ -174,7 +176,7 @@
     lines.push("zeit:");
     lines.push("  spieldauer_minuten: " + Number(config.gameDurationMinutes));
     lines.push("  pause_minuten: " + Number(config.breakMinutes));
-    lines.push("  turnierdauer_minuten: " + Number(config.totalDurationMinutes));
+    lines.push("  verfuegbare_zeit_minuten: " + Number(config.totalDurationMinutes));
     lines.push("");
     lines.push("regeln:");
     lines.push("  gleicher_verein_erlaubt: " + (config.sameClubAllowed ? "true" : "false"));
@@ -211,11 +213,37 @@
       });
   }
 
+  /**
+   * Einstellungen base64url-kodiert für den Link (#cfg=…):
+   * Text (YAML) → UTF-8 → base64url ohne Auffüllzeichen. Läuft in Browser und Node.
+   */
+  function encodeHashConfig(text) {
+    const bytes = new TextEncoder().encode(String(text));
+    let binary = "";
+    for (let index = 0; index < bytes.length; index += 1) {
+      binary += String.fromCharCode(bytes[index]);
+    }
+    return btoa(binary).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+
+  function decodeHashConfig(payload) {
+    let base = String(payload).replace(/-/g, "+").replace(/_/g, "/");
+    while (base.length % 4) base += "=";
+    const binary = atob(base);
+    const bytes = new Uint8Array(binary.length);
+    for (let index = 0; index < binary.length; index += 1) {
+      bytes[index] = binary.charCodeAt(index);
+    }
+    return new TextDecoder("utf-8").decode(bytes);
+  }
+
   const api = {
     parseConfigYaml: parseConfigYaml,
     parseTeamList: parseTeamList,
     toConfigYaml: toConfigYaml,
     parseScalar: parseScalar,
+    encodeHashConfig: encodeHashConfig,
+    decodeHashConfig: decodeHashConfig,
   };
   root.TurnierConfig = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

@@ -587,7 +587,7 @@
         schedule.unscheduledPairs.length +
           " von " +
           schedule.pairingsTotal +
-          " möglichen Paarungen passen nicht in die Turnierdauer (bzw. sind mit der Pausen-Regel nicht vereinbar)."
+          " möglichen Paarungen passen nicht in die verfügbare Zeit (bzw. sind mit der Pausen-Regel nicht vereinbar)."
       );
     } else if (
       schedule.pairingsTotal <= schedule.capacity &&
@@ -598,7 +598,7 @@
 
     if (schedule.pairingsTotal < schedule.capacity) {
       notes.push(
-        "Zu wenige Teams für die Turnierdauer: " +
+        "Zu wenig Teams, um die verfügbare Zeit voll auszufüllen: " +
           schedule.pairingsTotal +
           " mögliche Paarungen, " +
           schedule.capacity +
@@ -661,6 +661,7 @@
   const api = {
     inferClub: inferClub,
     buildTeams: buildTeams,
+    allowedPairs: allowedPairs,
     plannedSlots: plannedSlots,
     formatMinutes: formatMinutes,
     createSchedule: createSchedule,

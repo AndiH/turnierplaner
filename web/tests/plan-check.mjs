@@ -1,9 +1,11 @@
 /*
- * Prüft die JavaScript-Portierung gegen die Referenzdaten aus Python.
+ * Plantests: die Website-Planung muss zu den gespeicherten Referenzplänen passen.
  *
- * Aufruf:
- *   uv run python tools/make_golden.py     # Referenzdaten neu erzeugen
- *   node web/tests/compare.mjs             # Portierung vergleichen
+ * Die Referenzpläne in golden.json sind eingefrorene Soll-Ergebnisse
+ * (Spiele, Zeitfenster, Pausenzahlen, Hinweise, Warnungen). Ändert sich die
+ * Planung, muss golden.json bewusst aktualisiert werden.
+ *
+ * Aufruf: node web/tests/plan-check.mjs
  */
 import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
@@ -15,12 +17,26 @@ const here = dirname(fileURLToPath(import.meta.url));
 const planer = require(join(here, "..", "planer.js"));
 const golden = JSON.parse(readFileSync(join(here, "golden.json"), "utf8"));
 
+const COMPARED = [
+  "plannedSlots",
+  "windowSlots",
+  "capacity",
+  "gameCount",
+  "usedSlots",
+  "pairingsTotal",
+  "maxBreakStreak",
+  "games",
+  "slots",
+  "teamStats",
+  "unscheduledPairs",
+  "notes",
+  "warnings",
+];
+
 function startMinutes(iso) {
-  const [datePart, timePart] = iso.split("T");
+  const [, timePart] = iso.split("T");
   const [hours, minutes] = timePart.split(":").map(Number);
-  if (!datePart || Number.isNaN(hours) || Number.isNaN(minutes)) {
-    throw new Error("Startzeit nicht lesbar: " + iso);
-  }
+  if (Number.isNaN(hours) || Number.isNaN(minutes)) throw new Error("Startzeit nicht lesbar: " + iso);
   return hours * 60 + minutes;
 }
 
@@ -36,10 +52,8 @@ function summarise(scenario) {
     maxBreaksInARow: input.settings.max_breaks_in_a_row,
     seed: input.settings.seed ?? null,
   };
-  const teams = planer.buildTeams(input.teams);
-  const schedule = planer.createSchedule(teams, settings, startMinutes(input.start));
+  const schedule = planer.createSchedule(planer.buildTeams(input.teams), settings, startMinutes(input.start));
   return {
-    name: scenario.name,
     plannedSlots: schedule.plannedSlots,
     windowSlots: schedule.windowSlots,
     capacity: schedule.capacity,
@@ -74,41 +88,25 @@ function summarise(scenario) {
   };
 }
 
-function compare(label, expected, actual, failures) {
-  const left = JSON.stringify(expected);
-  const right = JSON.stringify(actual);
-  if (left !== right) {
-    failures.push(`  ${label}\n    Python: ${left}\n    JS:     ${right}`);
-  }
-}
-
 let failures = 0;
 for (const scenario of golden) {
-  const problems = [];
   const actual = summarise(scenario);
-  for (const key of [
-    "plannedSlots",
-    "windowSlots",
-    "capacity",
-    "gameCount",
-    "usedSlots",
-    "pairingsTotal",
-    "maxBreakStreak",
-    "games",
-    "slots",
-    "teamStats",
-    "unscheduledPairs",
-    "notes",
-    "warnings",
-  ]) {
-    compare(key, scenario[key], actual[key], problems);
+  const problems = [];
+  for (const key of COMPARED) {
+    const expected = JSON.stringify(scenario[key]);
+    const got = JSON.stringify(actual[key]);
+    if (expected !== got) {
+      problems.push(`  ${key}\n    erwartet: ${expected}\n    erhalten: ${got}`);
+    }
   }
   if (problems.length) {
     failures += 1;
     console.log(`FEHLER im Szenario "${scenario.name}":`);
     problems.forEach((problem) => console.log(problem));
   } else {
-    console.log(`ok   ${scenario.name} (${actual.gameCount} Spiele, längste Pausenserie ${actual.maxBreakStreak})`);
+    console.log(
+      `ok   ${scenario.name} (${actual.gameCount} Spiele, längste Pausenserie ${actual.maxBreakStreak})`
+    );
   }
 }
 
@@ -116,4 +114,4 @@ if (failures) {
   console.log(`\n${failures} von ${golden.length} Szenarien weichen ab.`);
   process.exit(1);
 }
-console.log(`\nAlle ${golden.length} Szenarien stimmen mit der Python-Planung überein.`);
+console.log(`\nAlle ${golden.length} Szenarien entsprechen den Referenzplänen.`);

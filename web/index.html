@@ -3,22 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spielplan-Generator – Handballturnier</title>
+<title>Spielplan-Generator – Turniere aller Art</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="topbar no-print">
+  <span class="topbar-label">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 4 5.7 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.7-4-9s1.5-6.5 4-9z"/></svg>
+    Haupt-Zugangspunkt
+  </span>
+  <a class="topbar-link" href="https://andih.github.io/turnierplaner/" target="_blank" rel="noopener">https://andih.github.io/turnierplaner/</a>
+  <button type="button" id="btn-copy-link" class="small">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+    <span id="btn-copy-link-label">Link kopieren</span>
+  </button>
+</div>
+
 <header class="app-header no-print">
   <div>
     <h1>Spielplan-Generator</h1>
-    <p class="subtitle">Kinder-Handballturnier · Eingaben wie in der Konfigurationsdatei (YAML) · Ausgabe zum Drucken</p>
+    <p class="subtitle">Für Turniere aller Art, gemacht für Kinder-Handballturniere · Eingaben wie in der Konfigurationsdatei (YAML) · Ausgabe zum Drucken</p>
   </div>
   <div class="header-actions">
-    <button type="button" id="btn-generate" class="primary">Spielplan erzeugen</button>
-    <button type="button" id="btn-print">Drucken / PDF</button>
-    <button type="button" id="btn-reset" class="ghost">Zurücksetzen</button>
+    <button type="button" id="btn-generate" class="primary">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+      Spielplan erzeugen
+    </button>
+    <button type="button" id="btn-print">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V4h12v5"/><rect x="3" y="9" width="18" height="7" rx="2"/><path d="M7 14h10v6H7z"/></svg>
+      Drucken / PDF
+    </button>
+    <button type="button" id="btn-share" title="Link mit den aktuellen Eingaben kopieren – beim Öffnen erscheint der Spielplan">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+      <span id="btn-share-label">Turnier teilen</span>
+    </button>
+    <button type="button" id="btn-reset" class="ghost">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      Zurücksetzen
+    </button>
   </div>
   <details class="print-hint no-print">
-    <summary>Die Zeilen „Datum · URL · Seitenzahl“ im Ausdruck loswerden</summary>
+    <summary>
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.01"/></svg>
+      Die Zeilen „Datum · URL · Seitenzahl“ im Ausdruck loswerden
+    </summary>
     <p>
       Diese Angaben setzt der Browser beim Drucken selbst hinzu (Kopf- und Fußzeile) – eine
       Webseite kann sie aus Sicherheitsgründen nicht abschalten. Im Druckdialog einmal abwählen,
@@ -31,35 +59,43 @@
       <li><strong>Firefox:</strong> Ränder auf „Keine“ stellen</li>
     </ul>
     <p>
-      Garantiert ohne diese Zeilen und ohne Klicks: <code>uv run python tools/web_to_pdf.py</code>
+      Garantiert ohne diese Zeilen und ohne Klicks: <code>node tools/web-to-pdf.mjs</code>
       erzeugt <code>output/spielplan-web.pdf</code> direkt aus dieser Seite.
     </p>
   </details>
 </header>
 
-<p id="message" class="message no-print" hidden></p>
+<div class="step-bar input-bar no-print">
+  <span class="step-no">1</span>
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
+  <h2>Eingaben</h2>
+  <span class="step-note">Turnier, Mannschaften, Zeit, Regeln – jede Änderung erzeugt den Plan sofort neu</span>
+</div>
 
 <form id="form" class="no-print" autocomplete="off">
   <fieldset>
-    <legend>Turnier</legend>
-    <label>Titel <span class="path">turnier.titel</span>
+    <legend><span class="legend-inner">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+      Turnier</span></legend>
+    <label>Titel <span class="path">turnier.titel</span><span class="help" tabindex="0" role="note" data-tip="Titel des Plans – erscheint oben auf jedem Ausdruck.">?</span>
       <input type="text" id="f-titel" value="Mini-Handballturnier">
     </label>
-    <label>Datum <span class="path">turnier.datum</span>
+    <label>Datum <span class="path">turnier.datum</span><span class="help" tabindex="0" role="note" data-tip="Turniertag, Format TT.MM.JJJJ oder JJJJ-MM-TT.">?</span>
       <input type="text" id="f-datum" value="2027-06-12" placeholder="JJJJ-MM-TT oder TT.MM.JJJJ">
     </label>
-    <label>Beginn <span class="path">turnier.startzeit</span>
+    <label>Beginn <span class="path">turnier.startzeit</span><span class="help" tabindex="0" role="note" data-tip="Uhrzeit des ersten Spiels (HH:MM). Alle Zeiten des Plans werden daraus berechnet.">?</span>
       <input type="time" id="f-startzeit" value="10:00">
     </label>
-    <label>Ort <span class="path">turnier.ort</span>
+    <label>Ort <span class="path">turnier.ort</span><span class="help" tabindex="0" role="note" data-tip="Halle oder Ort für den Kopf des Ausdrucks – darf leer bleiben.">?</span>
       <input type="text" id="f-ort" value="Sporthalle am Park, Musterstadt">
     </label>
   </fieldset>
 
-  <fieldset class="wide">
-    <legend>Mannschaften <span class="path">teams</span></legend>
-    <label class="full">Eine Mannschaft pro Zeile; für die Vereinsregel wird „Verein I/II“ automatisch erkannt,
-      explizit geht auch <code>Verein: Mannschaft</code>.
+  <fieldset class="teams">
+    <legend><span class="legend-inner">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="3.5"/><path d="M22 20v-1.5a4 4 0 0 0-3-3.85"/><path d="M16 3.4a3.5 3.5 0 0 1 0 6.9"/></svg>
+      Mannschaften</span> <span class="path">teams</span><span class="help" tabindex="0" role="note" data-tip="Eine Mannschaft pro Zeile. Vereine werden aus dem Namen abgeleitet („Verein I/II“); „Verein: Mannschaft“ setzt sie explizit.">?</span></legend>
+    <label class="full">Eine Mannschaft pro Zeile; „Verein I/II“ und „Verein: Mannschaft“ werden erkannt.
       <textarea id="f-teams" rows="8">TV Musterstadt I
 TV Musterstadt II
 SV Beispielheim I
@@ -71,62 +107,95 @@ SG Lindental</textarea>
   </fieldset>
 
   <fieldset>
-    <legend>Zeit &amp; Felder</legend>
-    <label>Spielfelder <span class="path">felder</span>
+    <legend><span class="legend-inner">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+      Zeit &amp; Felder</span></legend>
+    <label>Spielfelder <span class="path">felder</span><span class="help" tabindex="0" role="note" data-tip="Wie viele Felder gleichzeitig bespielt werden. Das Zeitraster gilt für alle Felder gemeinsam.">?</span>
       <input type="number" id="f-felder" value="2" min="1" max="6" step="1">
     </label>
-    <label>Spieldauer (Min.) <span class="path">zeit.spieldauer_minuten</span>
+    <label>Spieldauer (Min.) <span class="path">zeit.spieldauer_minuten</span><span class="help" tabindex="0" role="note" data-tip="Dauer eines Spiels in Minuten.">?</span>
       <input type="number" id="f-spieldauer" value="10" min="1" step="1">
     </label>
-    <label>Pause zwischen Spielen (Min.) <span class="path">zeit.pause_minuten</span>
+    <label>Pause zwischen Spielen (Min.) <span class="path">zeit.pause_minuten</span><span class="help" tabindex="0" role="note" data-tip="Pause zwischen zwei Zeitfenstern. Die Pause nach dem letzten Spiel wird nicht angesetzt.">?</span>
       <input type="number" id="f-pause" value="4" min="0" step="1">
     </label>
-    <label>Turnierdauer (Min.) <span class="path">zeit.turnierdauer_minuten</span>
+    <label>Verfügbare Zeit (Min.) <span class="path">zeit.verfuegbare_zeit_minuten</span><span class="help" tabindex="0" role="note" data-tip="Hall- oder Spielzeit, die dir zur Verfügung steht. Daraus ergeben sich die Zeitfenster: (Zeit + Pause) ÷ (Spieldauer + Pause), abgerundet. Was nicht hineinpasst, wird als „nicht eingeplant“ vermerkt.">?</span>
       <input type="number" id="f-turnierdauer" value="140" min="1" step="1">
     </label>
+    <p class="live-hint" id="hint-dauer">
+      <span class="live-text" id="hint-dauer-text" aria-live="polite"></span>
+      <span class="live-tag">live berechnet</span>
+    </p>
   </fieldset>
 
   <fieldset>
-    <legend>Regeln</legend>
+    <legend><span class="legend-inner">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="#fff"/><circle cx="15" cy="12" r="2" fill="#fff"/><circle cx="7" cy="17" r="2" fill="#fff"/></svg>
+      Regeln</span></legend>
     <label class="check">
       <input type="checkbox" id="f-verein">
-      Vereinsduelle erlaubt <span class="path">regeln.gleicher_verein_erlaubt</span>
+      Vereinsduelle erlaubt <span class="path">regeln.gleicher_verein_erlaubt</span><span class="help" tabindex="0" role="note" data-tip="Ob Mannschaften desselben Vereins gegeneinander spielen dürfen. „Aus“ lässt Vereinsduelle weg.">?</span>
     </label>
-    <label>Mindestpausen pro Mannschaft <span class="path">regeln.min_pausen_pro_team</span>
+    <label>Mindestpausen pro Mannschaft <span class="path">regeln.min_pausen_pro_team</span><span class="help" tabindex="0" role="note" data-tip="Mindestzahl an Zeitfenstern ohne eigenes Spiel pro Mannschaft. Reicht die Zeit dafür nicht, verschiebt der Plan Spiele nach hinten.">?</span>
       <input type="number" id="f-minpausen" value="1" min="0" step="1">
     </label>
-    <label>Höchstens Pausen in Folge <span class="path">regeln.max_pausen_in_folge</span>
+    <label>Höchstens Pausen in Folge <span class="path">regeln.max_pausen_in_folge</span><span class="help" tabindex="0" role="note" data-tip="Zielwert: höchstens so viele Pausen hintereinander. Ist das nicht erreichbar, zeigt der Plan die beste Verteilung und warnt.">?</span>
       <input type="number" id="f-maxfolge" value="2" min="0" step="1">
     </label>
-    <label>Variante (seed, optional) <span class="path">regeln.seed</span>
+    <label>Startwert (Seed, optional) <span class="path">regeln.seed</span><span class="help" tabindex="0" role="note" data-tip="Startwert des Zufallsgenerators (Seed): gleicher Wert ergibt denselben Plan, eine andere Zahl eine andere, gleichwertige Lösung. Leer = fester Standard-Startwert.">?</span>
       <input type="number" id="f-seed" placeholder="leer = Standard" step="1">
     </label>
   </fieldset>
 
   <fieldset>
-    <legend>Ausgabe</legend>
+    <legend><span class="legend-inner">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+      Ausgabe</span></legend>
     <label class="check">
       <input type="checkbox" id="f-ergebnisse">
-      Ergebnisspalten anzeigen <span class="path">ergebnisse</span>
+      Ergebnisspalten anzeigen <span class="path">ergebnisse</span><span class="help" tabindex="0" role="note" data-tip="Blendet Ergebnis-Spalten im Ausdruck ein – zum Ausfüllen von Hand. Bei Kindern meist aus.">?</span>
     </label>
-    <label class="full">Hinweise für den Plan <span class="path">hinweise</span>
+    <label class="full">Hinweise für den Plan <span class="path">hinweise</span><span class="help" tabindex="0" role="note" data-tip="Freie Hinweise, eine Zeile pro Eintrag – erscheinen im Abschnitt „Hinweise“ des Ausdrucks.">?</span>
       <textarea id="f-hinweise" rows="2" placeholder="eine Zeile pro Hinweis"></textarea>
     </label>
   </fieldset>
 
-  <fieldset class="wide">
-    <legend>Konfigurationsdatei (YAML)</legend>
-    <p class="hint">
-      Text einfügen und „Übernehmen“: entweder eine komplette Turnierkonfiguration
-      (<code>config.yaml</code>) oder nur eine Mannschaftsliste (eine Mannschaft pro Zeile).
-    </p>
-    <textarea id="f-yaml" rows="6" placeholder="turnier:&#10;  titel: ..."></textarea>
-    <div class="row-actions">
-      <button type="button" id="btn-yaml-apply">Übernehmen</button>
-      <button type="button" id="btn-yaml-export">Aktuelle Einstellungen als YAML anzeigen</button>
+  <details class="wide yaml-panel" id="yaml-panel">
+    <summary>
+      <span class="legend-inner">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M10 13l-2 2 2 2M14 13l2 2-2 2"/></svg>
+        Konfigurationsdatei (YAML)<span class="badge">optional</span>
+      </span>
+      <svg class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </summary>
+    <div class="yaml-body">
+      <p class="hint">
+        Text einfügen und „Übernehmen“: entweder eine komplette Turnierkonfiguration
+        (<code>config.example.yaml</code>) oder nur eine Mannschaftsliste (eine Mannschaft pro Zeile).
+      </p>
+      <textarea id="f-yaml" rows="6" placeholder="turnier:&#10;  titel: ..."></textarea>
+      <div class="row-actions">
+        <button type="button" id="btn-yaml-apply">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          Übernehmen
+        </button>
+        <button type="button" id="btn-yaml-export">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H7a2 2 0 0 0-2 2v3.5A2.5 2.5 0 0 1 2.5 12 2.5 2.5 0 0 1 5 14.5V18a2 2 0 0 0 2 2h1"/><path d="M16 4h1a2 2 0 0 1 2 2v3.5a2.5 2.5 0 0 0 2.5 2.5-2.5 2.5 0 0 0-2.5 2.5V18a2 2 0 0 1-2 2h-1"/></svg>
+          Aktuelle Einstellungen als YAML anzeigen
+        </button>
+      </div>
     </div>
-  </fieldset>
+  </details>
 </form>
+
+<div class="step-bar output-bar no-print" id="output-head">
+  <span class="step-no">2</span>
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12"/><path d="M7 12l5 5 5-5"/><path d="M4 20h16"/></svg>
+  <h2>Ausgabe: Spielplan</h2>
+  <span class="step-note">entsteht aus den Eingaben oben · vier Abschnitte zum Drucken: Spielplan, je Mannschaft, je Feld, Hinweise</span>
+</div>
+
+<p id="message" class="message no-print" hidden></p>
 
 <main id="plan" class="plan" aria-live="polite"></main>
 

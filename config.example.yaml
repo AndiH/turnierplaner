@@ -30,13 +30,13 @@ felder: 2                        # 1 bis N Spielfelder
 zeit:
   spieldauer_minuten: 10         # Dauer eines Spiels
   pause_minuten: 4               # Pause zwischen zwei Spielen
-  turnierdauer_minuten: 140      # gesamte Turnierdauer (Spiele werden eingepasst)
+  verfuegbare_zeit_minuten: 140  # verfügbare Hallzeit; daraus ergeben sich die Zeitfenster
 
 regeln:
   gleicher_verein_erlaubt: false # dürfen "TV Musterstadt I" und II gegeneinander spielen?
   min_pausen_pro_team: 1         # Mindestzahl Zeitfenster ohne eigenes Spiel pro Mannschaft
   max_pausen_in_folge: 2         # möglichst kurze Pausenserien (0 = ohne Vorgabe)
-  seed: null                     # Zahl setzen für reproduzierbare Varianten
+  seed: null                     # Startwert (Seed); leer = Standard, Zahl = andere reproduzierbare Lösung
 
 hinweise:                        # zusätzliche Hinweise für den Plan
   - "Halle ab 9:30 Uhr geöffnet"

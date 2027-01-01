@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - "web/**"
-      - "tools/build_site.py"
+      - "tools/build-site.mjs"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -28,13 +28,8 @@ jobs:
       - name: Repository auschecken
         uses: actions/checkout@v4
 
-      - name: Python einrichten
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
       - name: Website zusammenstellen
-        run: python tools/build_site.py --output _site
+        run: node tools/build-site.mjs --output _site
 
       - name: Pages konfigurieren
         uses: actions/configure-pages@v5

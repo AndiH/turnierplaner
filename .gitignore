@@ -1,24 +1,18 @@
-# Python
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-
-# Erzeugte Pläne
-output/
+# Nichts von Python mehr – dieses Projekt ist eine reine Website (HTML/CSS/JS).
 
 # Website-Build für GitHub Pages
 _site/
 
+# Erzeugte PDFs
+output/
+
 # Lokale Turnierdaten – bleiben auf dem eigenen Rechner
+config.yaml
 config.local.yaml
 *.local.yaml
 turniere/
 teams.txt
 
-# LaTeX-Hilfsdateien
-*.aux
-*.log
-*.fls
-*.fdb_latexmk
-*.synctex.gz
+# Werkzeuge / Betriebssystem
+node_modules/
+.DS_Store
